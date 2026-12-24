@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apply Scared — CSITAN EM Short</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231a123e'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Arial Black' font-size='40' fill='%23ffd166'%3EC%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="stage" width="1080" height="1920"></canvas>
+
+    <!-- texture & readability layers -->
+    <div id="vignette"></div>
+    <div id="top-shade"></div>
+    <div id="bottom-shade"></div>
+
+    <!-- persistent story chapter pill -->
+    <div id="beat-label">
+      <span class="beat-dot"></span>
+      <span id="beat-text">CSITAN PRESENTS</span>
+    </div>
+
+    <!-- opening community framing (shot 0) -->
+    <div id="opening-overlay" class="overlay">
+      <div class="open-wrap" id="openWrap">
+        <div class="open-brand" id="openBrand">
+          <span class="ob-mark">C</span>
+          <span class="ob-name">CSITAN</span>
+          <span class="ob-sep"></span>
+          <span class="ob-tag">ONE VALLEY. ONE COMMUNITY.</span>
+        </div>
+        <div class="open-title" id="openTitle">
+          <span class="ot-one">ONE</span>
+          <span class="ot-community">COMMUNITY</span>
+        </div>
+        <div class="open-band" id="openBand">
+          <div class="ob-line">FROM CAMPUSES ACROSS</div>
+          <div class="ob-valley">KATHMANDU VALLEY</div>
+        </div>
+        <div class="open-sub" id="openSub">BSc CSIT students · Kathmandu · Lalitpur · Bhaktapur · Kirtipur</div>
+      </div>
+    </div>
+
+    <!-- growth montage skill cards -->
+    <div id="growth-layer">
+      <div class="skill-card" data-skill="0">
+        <div class="sc-top"><span class="sc-dot"></span> GROWING THROUGH CSITAN</div>
+        <div class="sc-title">ORGANIZING EVENTS</div>
+        <div class="sc-bar"><i></i></div>
+      </div>
+      <div class="skill-card" data-skill="1">
+        <div class="sc-top"><span class="sc-dot"></span> GROWING THROUGH CSITAN</div>
+        <div class="sc-title">REAL CONNECTIONS</div>
+        <div class="sc-bar"><i></i></div>
+      </div>
+      <div class="skill-card" data-skill="2">
+        <div class="sc-top"><span class="sc-dot"></span> GROWING THROUGH CSITAN</div>
+        <div class="sc-title">BUILDING REAL SKILLS</div>
+        <div class="sc-bar"><i></i></div>
+      </div>
+    </div>
+
+    <!-- intrusive doubts (line 6) -->
+    <div id="doubt-layer">
+      <div class="doubt-bubble" data-doubt="0"><span>YOU?</span></div>
+      <div class="doubt-bubble" data-doubt="1"><span>NO SKILLS.</span></div>
+      <div class="doubt-bubble" data-doubt="2"><span>THEY'LL REJECT YOU.</span></div>
+    </div>
+
+    <!-- pop-in storytime captions -->
+    <div id="captions"></div>
+
+    <!-- Instagram post overlay (shot 5) -->
+    <div id="ig-overlay" class="overlay">
+      <div class="ig-phone" id="igPhone">
+        <div class="ig-screen">
+          <div class="ig-status">
+            <span>9:41</span>
+            <div class="ig-island"></div>
+            <div class="ig-status-icons">
+              <span class="sig"><i></i><i></i><i></i><i></i></span>
+              <span class="wifi"></span>
+              <span class="batt"><i></i></span>
+            </div>
+          </div>
+
+          <div class="ig-appbar">
+            <div class="ig-wordmark">Instagram</div>
+            <div class="ig-appbar-icons">
+              <svg viewBox="0 0 24 24" width="38" height="38"><path d="M12 21s-7.5-4.6-9.3-9.2C1.2 8.2 3.3 4.7 6.8 4.7c2 0 3.6 1.1 4.5 2.6.4.6 1 1.1 1.4 1.1.5 0 1.1-.5 1.4-1.1.9-1.5 2.5-2.6 4.5-2.6 3.5 0 5.6 3.5 4.1 7.1C19.5 16.4 12 21 12 21z" fill="none" stroke="#f8fafc" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <svg viewBox="0 0 24 24" width="38" height="38"><path d="M21 11.5l-9.2 9.2-9.2-9.2a1.6 1.6 0 010-2.3l6.4-6.4a4 4 0 015.5 5.5l-6.5 6.5a2.3 2.3 0 01-3.3-3.3l6-6" fill="none" stroke="#f8fafc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(2 2) scale(0.84)"/></svg>
+            </div>
+          </div>
+
+          <div class="ig-stories">
+            <div class="ig-story">
+              <div class="story-ring"><span class="story-avatar av-csitan">C</span></div>
+              <span>csitanofficial</span>
+            </div>
+            <div class="ig-story">
+              <div class="story-ring"><span class="story-avatar av-a">A</span></div>
+              <span>csit_fam</span>
+            </div>
+            <div class="ig-story">
+              <div class="story-ring"><span class="story-avatar av-b">S</span></div>
+              <span>csitan_lab</span>
+            </div>
+            <div class="ig-story">
+              <div class="story-ring"><span class="story-avatar av-c">B</span></div>
+              <span>build.in.c</span>
+            </div>
+            <div class="ig-story">
+              <div class="story-ring"><span class="story-avatar av-d">Y</span></div>
+              <span>your.idea</span>
+            </div>
+          </div>
+
+          <div class="ig-post" id="igPost">
+            <div class="ig-post-head" id="igPostHead">
+              <div class="ig-avatar"><span>C</span></div>
+              <div class="ig-user">
+                <div class="ig-handle">csitanofficial <span class="verified">✓</span></div>
+                <div class="ig-loc">CSITAN · Official account</div>
+              </div>
+              <div class="ig-dots"><i></i><i></i><i></i></div>
+            </div>
+
+            <div class="ig-media" id="igMedia">
+              <div class="ig-grid"></div>
+              <div class="ig-orb orb1"></div>
+              <div class="ig-orb orb2"></div>
+              <div class="ig-orb orb3"></div>
+              <div class="ig-media-inner">
+                <div class="ig-chip"><span></span> CSITAN • EM APPLICATIONS 2026</div>
+                <div class="ig-poster-kicker" id="igPosterKicker">BSC CSIT STUDENTS • ONE VALLEY</div>
+                <div class="ig-poster-title" id="igPosterTitle">ONE<em>COMMUNITY</em></div>
+                <div class="ig-poster-sub" id="igPosterSub">FROM CAMPUSES ACROSS <b>KATHMANDU VALLEY</b></div>
+                <div class="ig-poster-tags"><b>KATHMANDU</b><i></i><b>LALITPUR</b><i></i><b>BHAKTAPUR</b><i></i><b>KIRTIPUR</b></div>
+                <div class="ig-open-banner" id="igOpenBanner">
+                  <span class="iob-label">EM FORM</span>
+                  <span class="iob-big">OPEN</span>
+                  <span class="iob-arrow">→</span>
+                </div>
+              </div>
+              <div class="ig-glint" id="igGlint"></div>
+            </div>
+
+            <div class="ig-actions">
+              <div class="ig-actions-left">
+                <svg viewBox="0 0 24 24" width="42" height="42"><path d="M12 20.5s-7.3-4.4-9-8.9C1.5 8 3.5 4.8 6.8 4.8c2 0 3.6 1.1 4.4 2.5.4.7.9 1 1.2 1 .4 0 .9-.4 1.2-1 .9-1.4 2.4-2.5 4.4-2.5 3.3 0 5.3 3.2 3.8 6.8-1.7 4.5-9 8.9-9 8.9z" fill="#f43f5e" stroke="#f43f5e" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                <svg viewBox="0 0 24 24" width="40" height="40"><path d="M20.5 11.6c0 4.2-3.8 7.6-8.5 7.6-1.2 0-2.4-.2-3.4-.6L4 20l1.2-3.8C4.3 14.9 3.5 13.3 3.5 11.6 3.5 7.4 7.3 4 12 4s8.5 3.4 8.5 7.6z" fill="none" stroke="#f8fafc" stroke-width="1.9" stroke-linejoin="round"/></svg>
+                <svg viewBox="0 0 24 24" width="40" height="40"><path d="M21 3.5L2.8 10.7l6 2.2 2.2 6L21 3.5z" fill="none" stroke="#f8fafc" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.8 12.9L21 3.5" fill="none" stroke="#f8fafc" stroke-width="1.9" stroke-linecap="round"/></svg>
+              </div>
+              <svg viewBox="0 0 24 24" width="38" height="38"><path d="M6 3.5h12v17l-6-4.1-6 4.1v-17z" fill="none" stroke="#f8fafc" stroke-width="1.9" stroke-linejoin="round"/></svg>
+            </div>
+
+            <div class="ig-likes">Liked by <b>csit_official</b> and <b>2,481 others</b></div>
+            <div class="ig-caption"><b>csitanofficial</b> One community: BSc CSIT students from campuses across Kathmandu Valley. EM Form is open! <span>Tap the link in our bio to apply.</span></div>
+            <div class="ig-comments">View all 126 comments</div>
+          </div>
+
+          <div class="ig-tabbar">
+            <span class="tab-ic active"><svg viewBox="0 0 24 24" width="31" height="31"><path d="M3 10.6L12 3l9 7.6V21h-6.2v-6.2H9.2V21H3z" fill="#ffffff"/></svg></span>
+            <span class="tab-ic"><svg viewBox="0 0 24 24" width="31" height="31"><circle cx="10.8" cy="10.8" r="6.7" fill="none" stroke="#f3f4f6" stroke-width="2.1"/><path d="M15.8 15.8L21 21" fill="none" stroke="#f3f4f6" stroke-width="2.1" stroke-linecap="round"/></svg></span>
+            <span class="tab-ic"><svg viewBox="0 0 24 24" width="31" height="31"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="#f3f4f6" stroke-width="2"/><path d="M12 7.8v8.4M7.8 12h8.4" fill="none" stroke="#f3f4f6" stroke-width="2.1" stroke-linecap="round"/></svg></span>
+            <span class="tab-ic"><svg viewBox="0 0 24 24" width="31" height="31"><path d="M12 20.5s-7.3-4.4-9-8.9C1.5 8 3.5 4.8 6.8 4.8c2 0 3.6 1.1 4.4 2.5.4.7.9 1 1.2 1 .4 0 .9-.4 1.2-1 .9-1.4 2.4-2.5 4.4-2.5 3.3 0 5.3 3.2 3.8 6.8-1.7 4.5-9 8.9-9 8.9z" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <span class="tab-avatar">C</span>
+          </div>
+
+          <div class="ig-splash" id="igSplash">
+            <div class="ig-splash-logo">Instagram</div>
+            <div class="ig-splash-spinner"></div>
+            <div class="ig-splash-text">Opening your feed…</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- incoming interview call popup (shot 7) -->
+    <div id="call-overlay" class="overlay">
+      <div class="call-card" id="callCard">
+        <div class="call-avatar">
+          <span class="call-pulse"></span>
+          <span class="brand-mark">C</span>
+        </div>
+        <div class="call-info">
+          <div class="call-kicker" id="callKicker"><i></i> INCOMING CALL</div>
+          <div class="call-name">CSITAN</div>
+          <div class="call-role" id="callRole">INTERVIEW CALL • EM 2026</div>
+          <div class="call-sub" id="callSub">EM Interview Panel is calling…</div>
+        </div>
+        <div class="call-right">
+          <div class="call-ring" id="callRing">
+            <span class="call-icon-phone">
+              <svg viewBox="0 0 24 24" width="46" height="46"><path d="M6.6 3.5l3.2 1 1 4.1-2 1.6c1.3 2.7 3.2 4.6 5.9 5.9l1.6-2 4.1 1 1 3.2c.1.8-.2 1.6-.9 2-1 .6-2.2.8-3.4.6-6.6-1.1-11.8-6.3-12.9-12.9-.2-1.2 0-2.4.6-3.4.4-.7 1.2-1 2-.9z" fill="#ffffff"/></svg>
+            </span>
+            <span class="call-icon-check">
+              <svg viewBox="0 0 24 24" width="48" height="48"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="call-timer" id="callTimer">ringing…</div>
+        </div>
+        <div class="call-waves" id="callWaves"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+
+    <!-- interview honesty overlay (shot 8) -->
+    <div id="interview-overlay" class="overlay">
+      <div class="int-chip" id="intChip"><span class="int-dot"></span> CSITAN EM INTERVIEW <i>•</i> BE YOURSELF</div>
+      <div class="int-stamp" id="intStamp">
+        <div class="is-kicker">ANSWERED WITH</div>
+        <div class="is-main">FULL <em>HONESTY</em></div>
+        <div class="is-sub"><span class="is-check">✓</span> NO SCRIPT. JUST YOUR STORY.</div>
+      </div>
+    </div>
+
+    <!-- application form UI (shot 6) -->
+    <div id="form-overlay" class="overlay">
+      <div class="form-card" id="formCard">
+        <div class="form-top">
+          <div class="form-brand"><span class="brand-mark">C</span><span>CSITAN</span></div>
+          <div class="form-top-title">EXECUTIVE MEMBER APPLICATION</div>
+          <div class="form-percent" id="formPercent">0%</div>
+        </div>
+        <div class="form-progress"><div class="form-progress-fill" id="formProgress"></div></div>
+        <div class="form-progress-label"><span>APPLICATION PROGRESS</span><span>TAKES LESS THAN 2 MINUTES</span></div>
+
+        <div class="form-fields" id="formFields">
+          <div class="form-field" data-field="0">
+            <div class="ff-label">FULL NAME</div>
+            <div class="ff-value">Your Name</div>
+            <div class="ff-check">✓</div>
+          </div>
+          <div class="form-field" data-field="1">
+            <div class="ff-label">PROGRAM</div>
+            <div class="ff-value">BSc CSIT · First Year</div>
+            <div class="ff-check">✓</div>
+          </div>
+          <div class="form-field" data-field="2">
+            <div class="ff-label">POSITION</div>
+            <div class="ff-value">Executive Member</div>
+            <div class="ff-check">✓</div>
+          </div>
+          <div class="form-field tall" data-field="3">
+            <div class="ff-label">WHY YOU?</div>
+            <div class="ff-value typed"><span id="formWhy"></span><span class="caret"></span></div>
+            <div class="ff-check">✓</div>
+          </div>
+        </div>
+
+        <div class="form-ready" id="formReady">
+          <div class="fr-eyebrow">APPLICATION COMPLETE</div>
+          <div class="fr-title">ONE BRAVE CLICK.</div>
+          <div class="fr-checks">
+            <span><b>✓</b> BSc CSIT</span>
+            <span><b>✓</b> Executive Member</span>
+            <span><b>✓</b> Ready to grow</span>
+          </div>
+        </div>
+
+        <div class="form-bottom">
+          <div class="form-note"><span class="note-dot"></span> Don’t let doubt fill this in for you.</div>
+          <button class="submit-btn" id="submitBtn">
+            <span id="submitLabel">SUBMIT APPLICATION</span>
+            <span class="btn-shine"></span>
+          </button>
+        </div>
+
+        <div class="fake-cursor" id="fakeCursor">
+          <svg viewBox="0 0 38 48" width="56" height="70"><path d="M4 3l26 18-12 2.2 6.4 14.4-5.2 2.4-6.5-14.4L4 32V3z" fill="#ffffff" stroke="#11162c" stroke-width="3.4" stroke-linejoin="round"/></svg>
+          <span class="cursor-ring" id="cursorRing"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- split screen before/after labels (shot 11) -->
+    <div id="split-overlay" class="overlay">
+      <div class="split-label left" id="splitLeft">
+        <div class="sl-kicker">BEFORE</div>
+        <div class="sl-main">UNSURE</div>
+      </div>
+      <div class="split-label right" id="splitRight">
+        <div class="sl-kicker">AFTER</div>
+        <div class="sl-main">CONFIDENT</div>
+      </div>
+      <div class="split-divider" id="splitDivider"></div>
+      <div class="split-arrow" id="splitArrow"><span>→</span></div>
+    </div>
+
+    <!-- end-card CTA (shot 12) -->
+    <div id="cta-overlay" class="overlay">
+      <div class="cta-outro" id="ctaOutro">
+        <span class="co-a">YOUR TURN.</span>
+        <span class="co-b">APPLY SCARED.</span>
+      </div>
+
+      <div class="cta-card" id="ctaCard">
+        <div class="cta-glow g1"></div>
+        <div class="cta-glow g2"></div>
+        <div class="cta-sheen" id="ctaSheen"></div>
+
+        <div class="cta-head" id="ctaHead">
+          <div class="cta-brand"><span class="brand-mark">C</span><span>CSITAN</span></div>
+          <div class="cta-head-tag">EXECUTIVE MEMBER APPLICATIONS</div>
+        </div>
+
+        <div class="cta-pill" id="ctaPill"><span></span> APPLICATIONS ARE OPEN NOW</div>
+        <div class="cta-title-small" id="ctaTitleSmall">EM FORM:</div>
+        <div class="cta-title-big" id="ctaTitleBig">OPEN</div>
+        <div class="cta-tagline" id="ctaTagline">APPLY SCARED. BUILD YOUR SKILLS.</div>
+
+        <div class="cta-button-wrap" id="ctaButtonWrap">
+          <div class="cta-button" id="ctaButton">
+            <span class="cta-btn-text">APPLY NOW</span>
+            <span class="cta-btn-arrow">→</span>
+            <span class="cta-btn-shine"></span>
+          </div>
+        </div>
+
+        <div class="cta-handle-row" id="ctaHandleRow">
+          <span class="cta-ig-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="#ffffff" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#ffffff" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.4" fill="#ffffff"/></svg>
+          </span>
+          <span class="cta-handle">@csitanofficial</span>
+          <span class="cta-bio">FORM LINK IN BIO</span>
+        </div>
+
+        <div class="cta-footer" id="ctaFooter">
+          <div class="cta-qr-wrap">
+            <img src="/qr_csitanofficial.png" alt="@csitanofficial QR code" />
+          </div>
+          <div class="cta-footer-text">
+            <div class="cft-big">DON’T WAIT TO FEEL READY.</div>
+            <div class="cft-small">Scan to open <b>@csitanofficial</b> on Instagram and find the EM Form link.</div>
+            <div class="cft-row"><span class="dot"></span> CSITAN · BUILD · CONNECT · IMPACT</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- dark beat / blackout -->
+    <div id="blackout"></div>
+
+    <!-- SELECTED reveal (shot 9) -->
+    <div id="selected-overlay" class="overlay">
+      <div class="sel-rays" id="selRays"></div>
+      <div class="sel-confetti" id="selConfetti"></div>
+
+      <div class="sel-pending" id="selPending">
+        <div class="sel-kicker" id="selKicker">ONE WEEK LATER…</div>
+        <div class="sel-status-card" id="selStatusCard">
+          <div class="ssc-top">
+            <div class="form-brand"><span class="brand-mark">C</span><span>CSITAN</span></div>
+            <div class="ssc-live"><i></i> APPLICATION UPDATE</div>
+          </div>
+          <div class="ssc-main">
+            <div class="ssc-label">EXECUTIVE MEMBER · 2026</div>
+            <div class="ssc-title" id="sscTitle">Reviewing your application</div>
+            <div class="ssc-dots"><i></i><i></i><i></i></div>
+          </div>
+          <div class="ssc-bar"><div class="ssc-bar-fill" id="sscBar"></div></div>
+        </div>
+      </div>
+
+      <div class="sel-result" id="selResult">
+        <div class="sel-result-top">
+          <div class="sel-badge" id="selBadge">
+            <svg viewBox="0 0 24 24" width="70" height="70"><path d="M5 12.5l4.6 4.6L19 7.5" fill="none" stroke="#1a1238" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="sel-ribbon">SELECTED AS EXECUTIVE MEMBER (EM)</div>
+        </div>
+        <div class="sel-title" id="selTitle">SELECTED!</div>
+        <div class="sel-sub" id="selSub">THE BRAVE CLICK CHANGED EVERYTHING</div>
+      </div>
+    </div>
+
+    <!-- camera-style flash -->
+    <div id="flash"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

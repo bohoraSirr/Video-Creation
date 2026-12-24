@@ -1,0 +1,790 @@
+[
+  {
+    "id": 1,
+    "display": "In this college, students either watch things happen... or they make them happen.",
+    "spoken": "In this college, students either watch things happen... or they make them happen.",
+    "file": "line_01.mp3",
+    "bytes": 23616,
+    "words": [
+      {
+        "text": "In",
+        "start": 0.1,
+        "duration": 0.173625
+      },
+      {
+        "text": "this",
+        "start": 0.285166,
+        "duration": 0.138875
+      },
+      {
+        "text": "college",
+        "start": 0.435666,
+        "duration": 0.451375
+      },
+      {
+        "text": "students",
+        "start": 0.944916,
+        "duration": 0.42825
+      },
+      {
+        "text": "either",
+        "start": 1.442583,
+        "duration": 0.2315
+      },
+      {
+        "text": "watch",
+        "start": 1.685666,
+        "duration": 0.289333
+      },
+      {
+        "text": "things",
+        "start": 1.986583,
+        "duration": 0.208333
+      },
+      {
+        "text": "happen",
+        "start": 2.2065,
+        "duration": 0.416666
+      },
+      {
+        "text": "or",
+        "start": 2.646291,
+        "duration": 0.138875
+      },
+      {
+        "text": "they",
+        "start": 2.79675,
+        "duration": 0.069458
+      },
+      {
+        "text": "make",
+        "start": 2.877791,
+        "duration": 0.219916
+      },
+      {
+        "text": "them",
+        "start": 3.10925,
+        "duration": 0.092583
+      },
+      {
+        "text": "happen",
+        "start": 3.213416,
+        "duration": 0.381958
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "display": "I wasn't sure I could make anything happen.",
+    "spoken": "I wasn't sure I could make anything happen.",
+    "file": "line_02.mp3",
+    "bytes": 13536,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.1,
+        "duration": 0.150458
+      },
+      {
+        "text": "wasn't",
+        "start": 0.262041,
+        "duration": 0.243041
+      },
+      {
+        "text": "sure",
+        "start": 0.516666,
+        "duration": 0.185166
+      },
+      {
+        "text": "I",
+        "start": 0.713416,
+        "duration": 0.069458
+      },
+      {
+        "text": "could",
+        "start": 0.794458,
+        "duration": 0.150458
+      },
+      {
+        "text": "make",
+        "start": 0.9565,
+        "duration": 0.185166
+      },
+      {
+        "text": "anything",
+        "start": 1.199541,
+        "duration": 0.3125
+      },
+      {
+        "text": "happen",
+        "start": 1.523625,
+        "duration": 0.3935
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "display": "First day of BSc CSIT. Everyone else sounded so sure.",
+    "spoken": "First day of B.Sc. CSIT. Everyone else sounded so sure.",
+    "file": "line_03.mp3",
+    "bytes": 27504,
+    "words": [
+      {
+        "text": "First",
+        "start": 0.1,
+        "duration": 0.370375
+      },
+      {
+        "text": "day",
+        "start": 0.481958,
+        "duration": 0.11575
+      },
+      {
+        "text": "of",
+        "start": 0.60925,
+        "duration": 0.069458
+      },
+      {
+        "text": "B.Sc",
+        "start": 0.690291,
+        "duration": 0.8217499
+      },
+      {
+        "text": "CSIT",
+        "start": 1.674083,
+        "duration": 0.82175
+      },
+      {
+        "text": "Everyone",
+        "start": 2.827791,
+        "duration": 0.381958
+      },
+      {
+        "text": "else",
+        "start": 3.221291,
+        "duration": 0.162041
+      },
+      {
+        "text": "sounded",
+        "start": 3.394916,
+        "duration": 0.300916
+      },
+      {
+        "text": "so",
+        "start": 3.707416,
+        "duration": 0.185166
+      },
+      {
+        "text": "sure",
+        "start": 3.904166,
+        "duration": 0.324083
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "display": "I had ideas... but I kept doubting myself.",
+    "spoken": "I had ideas... but I kept doubting myself.",
+    "file": "line_04.mp3",
+    "bytes": 14688,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.1,
+        "duration": 0.173625
+      },
+      {
+        "text": "had",
+        "start": 0.285166,
+        "duration": 0.162041
+      },
+      {
+        "text": "ideas",
+        "start": 0.458791,
+        "duration": 0.416666
+      },
+      {
+        "text": "but",
+        "start": 0.898625,
+        "duration": 0.127333
+      },
+      {
+        "text": "I",
+        "start": 1.0375,
+        "duration": 0.057875
+      },
+      {
+        "text": "kept",
+        "start": 1.106958,
+        "duration": 0.254625
+      },
+      {
+        "text": "doubting",
+        "start": 1.373166,
+        "duration": 0.254625
+      },
+      {
+        "text": "myself",
+        "start": 1.639333,
+        "duration": 0.474541
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "display": "Then I opened Instagram... and there it was. A post from @csitanofficial: EM Form Open.",
+    "spoken": "Then I opened Instagram... and there it was. A post from See-sit-an Official: E.M. Form Open.",
+    "file": "line_05.mp3",
+    "bytes": 31392,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0.1,
+        "duration": 0.173625
+      },
+      {
+        "text": "I",
+        "start": 0.285166,
+        "duration": 0.11575
+      },
+      {
+        "text": "opened",
+        "start": 0.4125,
+        "duration": 0.254625
+      },
+      {
+        "text": "Instagram",
+        "start": 0.678708,
+        "duration": 0.555541
+      },
+      {
+        "text": "and",
+        "start": 1.338416,
+        "duration": 0.057875
+      },
+      {
+        "text": "there",
+        "start": 1.407875,
+        "duration": 0.150458
+      },
+      {
+        "text": "it",
+        "start": 1.569916,
+        "duration": 0.069458
+      },
+      {
+        "text": "was",
+        "start": 1.650916,
+        "duration": 0.347208
+      },
+      {
+        "text": "A",
+        "start": 2.330083,
+        "duration": 0.150458
+      },
+      {
+        "text": "post",
+        "start": 2.492125,
+        "duration": 0.277791
+      },
+      {
+        "text": "from",
+        "start": 2.7815,
+        "duration": 0.150458
+      },
+      {
+        "text": "See-sit-an",
+        "start": 2.9435,
+        "duration": 0.462958
+      },
+      {
+        "text": "Official",
+        "start": 3.418041,
+        "duration": 0.416666
+      },
+      {
+        "text": "E.M.",
+        "start": 4.008333,
+        "duration": 0.185166
+      },
+      {
+        "text": "Form",
+        "start": 4.216666,
+        "duration": 0.300916
+      },
+      {
+        "text": "Open",
+        "start": 4.563875,
+        "duration": 0.3125
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "display": "My brain said, \"You? No skills. They'll reject you.\"",
+    "spoken": "My brain said, You? No skills. They'll reject you.",
+    "file": "line_06.mp3",
+    "bytes": 21744,
+    "words": [
+      {
+        "text": "My",
+        "start": 0.1,
+        "duration": 0.219916
+      },
+      {
+        "text": "brain",
+        "start": 0.3315,
+        "duration": 0.254625
+      },
+      {
+        "text": "said",
+        "start": 0.597666,
+        "duration": 0.243041
+      },
+      {
+        "text": "You",
+        "start": 0.898625,
+        "duration": 0.219916
+      },
+      {
+        "text": "No",
+        "start": 1.450458,
+        "duration": 0.2315
+      },
+      {
+        "text": "skills",
+        "start": 1.6935,
+        "duration": 0.50925
+      },
+      {
+        "text": "They'll",
+        "start": 2.538416,
+        "duration": 0.2315
+      },
+      {
+        "text": "reject",
+        "start": 2.7815,
+        "duration": 0.300916
+      },
+      {
+        "text": "you",
+        "start": 3.094,
+        "duration": 0.185166
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "display": "But what's the worst that could happen? Rejection?",
+    "spoken": "But what's the worst that could happen? Rejection?",
+    "file": "line_07.mp3",
+    "bytes": 15984,
+    "words": [
+      {
+        "text": "But",
+        "start": 0.1,
+        "duration": 0.150458
+      },
+      {
+        "text": "what's",
+        "start": 0.262041,
+        "duration": 0.185166
+      },
+      {
+        "text": "the",
+        "start": 0.458791,
+        "duration": 0.092583
+      },
+      {
+        "text": "worst",
+        "start": 0.562958,
+        "duration": 0.277791
+      },
+      {
+        "text": "that",
+        "start": 0.852333,
+        "duration": 0.069458
+      },
+      {
+        "text": "could",
+        "start": 0.933333,
+        "duration": 0.092583
+      },
+      {
+        "text": "happen",
+        "start": 1.0375,
+        "duration": 0.358791
+      },
+      {
+        "text": "Rejection",
+        "start": 1.72825,
+        "duration": 0.590291
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "display": "So I filled it. Closed my eyes. And hit submit.",
+    "spoken": "So I filled it. Closed my eyes. And hit submit.",
+    "file": "line_08.mp3",
+    "bytes": 21024,
+    "words": [
+      {
+        "text": "So",
+        "start": 0.1,
+        "duration": 0.300916
+      },
+      {
+        "text": "I",
+        "start": 0.4125,
+        "duration": 0.081
+      },
+      {
+        "text": "filled",
+        "start": 0.505083,
+        "duration": 0.2315
+      },
+      {
+        "text": "it",
+        "start": 0.748166,
+        "duration": 0.104166
+      },
+      {
+        "text": "Closed",
+        "start": 1.18425,
+        "duration": 0.347208
+      },
+      {
+        "text": "my",
+        "start": 1.543041,
+        "duration": 0.138875
+      },
+      {
+        "text": "eyes",
+        "start": 1.6935,
+        "duration": 0.381958
+      },
+      {
+        "text": "And",
+        "start": 2.411125,
+        "duration": 0.208333
+      },
+      {
+        "text": "hit",
+        "start": 2.631,
+        "duration": 0.162041
+      },
+      {
+        "text": "submit",
+        "start": 2.804625,
+        "duration": 0.347208
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "display": "One day later... SELECTED.",
+    "spoken": "One day later... Selected!",
+    "file": "line_09.mp3",
+    "bytes": 13968,
+    "words": [
+      {
+        "text": "One",
+        "start": 0.1,
+        "duration": 0.219916
+      },
+      {
+        "text": "day",
+        "start": 0.3315,
+        "duration": 0.11575
+      },
+      {
+        "text": "later",
+        "start": 0.458791,
+        "duration": 0.370375
+      },
+      {
+        "text": "Selected",
+        "start": 1.438875,
+        "duration": 0.555541
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "display": "That one brave click changed everything. I helped organize impactful events, connected with people, and built real skills.",
+    "spoken": "That one brave click changed everything. I helped organize impactful events, connected with people, and built real skills.",
+    "file": "line_10.mp3",
+    "bytes": 40032,
+    "words": [
+      {
+        "text": "That",
+        "start": 0.1,
+        "duration": 0.208333
+      },
+      {
+        "text": "one",
+        "start": 0.319916,
+        "duration": 0.162041
+      },
+      {
+        "text": "brave",
+        "start": 0.4935,
+        "duration": 0.219916
+      },
+      {
+        "text": "click",
+        "start": 0.725,
+        "duration": 0.266208
+      },
+      {
+        "text": "changed",
+        "start": 1.002791,
+        "duration": 0.439833
+      },
+      {
+        "text": "everything",
+        "start": 1.454166,
+        "duration": 0.405083
+      },
+      {
+        "text": "I",
+        "start": 2.191208,
+        "duration": 0.162041
+      },
+      {
+        "text": "helped",
+        "start": 2.364833,
+        "duration": 0.300916
+      },
+      {
+        "text": "organize",
+        "start": 2.677333,
+        "duration": 0.486125
+      },
+      {
+        "text": "impactful",
+        "start": 3.198166,
+        "duration": 0.613416
+      },
+      {
+        "text": "events",
+        "start": 3.823166,
+        "duration": 0.381958
+      },
+      {
+        "text": "connected",
+        "start": 4.251375,
+        "duration": 0.42825
+      },
+      {
+        "text": "with",
+        "start": 4.691208,
+        "duration": 0.11575
+      },
+      {
+        "text": "people",
+        "start": 4.8185,
+        "duration": 0.416666
+      },
+      {
+        "text": "and",
+        "start": 5.339333,
+        "duration": 0.092583
+      },
+      {
+        "text": "built",
+        "start": 5.4435,
+        "duration": 0.2315
+      },
+      {
+        "text": "real",
+        "start": 5.686583,
+        "duration": 0.185166
+      },
+      {
+        "text": "skills",
+        "start": 5.883333,
+        "duration": 0.451375
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "display": "I walked in unsure. I walked out a communicator, a builder, a leader.",
+    "spoken": "I walked in unsure. I walked out a communicator, a builder, a leader.",
+    "file": "line_11.mp3",
+    "bytes": 24768,
+    "words": [
+      {
+        "text": "I",
+        "start": 0.1,
+        "duration": 0.162041
+      },
+      {
+        "text": "walked",
+        "start": 0.273625,
+        "duration": 0.243041
+      },
+      {
+        "text": "in",
+        "start": 0.52825,
+        "duration": 0.069458
+      },
+      {
+        "text": "unsure",
+        "start": 0.60925,
+        "duration": 0.416666
+      },
+      {
+        "text": "I",
+        "start": 1.357875,
+        "duration": 0.173625
+      },
+      {
+        "text": "walked",
+        "start": 1.543041,
+        "duration": 0.254625
+      },
+      {
+        "text": "out",
+        "start": 1.80925,
+        "duration": 0.127333
+      },
+      {
+        "text": "a",
+        "start": 1.948166,
+        "duration": 0.0462909
+      },
+      {
+        "text": "communicator",
+        "start": 2.006,
+        "duration": 0.682875
+      },
+      {
+        "text": "a",
+        "start": 2.816208,
+        "duration": 0.0462909
+      },
+      {
+        "text": "builder",
+        "start": 2.874083,
+        "duration": 0.347208
+      },
+      {
+        "text": "a",
+        "start": 3.360166,
+        "duration": 0.0462909
+      },
+      {
+        "text": "leader",
+        "start": 3.418041,
+        "duration": 0.358791
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "display": "So don't wait to feel ready. Apply scared. CSITAN's EM form is open \u2014 apply now and build your skills.",
+    "spoken": "So don't wait to feel ready. Apply scared. See-sit-an's E.M. form is open. Apply now, and build your skills!",
+    "file": "line_12.mp3",
+    "bytes": 38448,
+    "words": [
+      {
+        "text": "So",
+        "start": 0.1,
+        "duration": 0.219916
+      },
+      {
+        "text": "don't",
+        "start": 0.3315,
+        "duration": 0.150458
+      },
+      {
+        "text": "wait",
+        "start": 0.4935,
+        "duration": 0.138875
+      },
+      {
+        "text": "to",
+        "start": 0.644,
+        "duration": 0.081
+      },
+      {
+        "text": "feel",
+        "start": 0.736583,
+        "duration": 0.208333
+      },
+      {
+        "text": "ready",
+        "start": 0.9565,
+        "duration": 0.277791
+      },
+      {
+        "text": "Apply",
+        "start": 1.566208,
+        "duration": 0.358791
+      },
+      {
+        "text": "scared",
+        "start": 1.936583,
+        "duration": 0.405083
+      },
+      {
+        "text": "See-sit-an's",
+        "start": 2.677333,
+        "duration": 0.590291
+      },
+      {
+        "text": "E.M.",
+        "start": 3.279166,
+        "duration": 0.185166
+      },
+      {
+        "text": "form",
+        "start": 3.475916,
+        "duration": 0.277791
+      },
+      {
+        "text": "is",
+        "start": 3.765291,
+        "duration": 0.162041
+      },
+      {
+        "text": "open",
+        "start": 3.938875,
+        "duration": 0.324083
+      },
+      {
+        "text": "Apply",
+        "start": 4.598625,
+        "duration": 0.324083
+      },
+      {
+        "text": "now",
+        "start": 4.93425,
+        "duration": 0.254625
+      },
+      {
+        "text": "and",
+        "start": 5.223625,
+        "duration": 0.104166
+      },
+      {
+        "text": "build",
+        "start": 5.339333,
+        "duration": 0.185166
+      },
+      {
+        "text": "your",
+        "start": 5.536125,
+        "duration": 0.081
+      },
+      {
+        "text": "skills",
+        "start": 5.628708,
+        "duration": 0.439833
+      }
+    ]
+  }
+]
