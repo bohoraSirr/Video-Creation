@@ -285,6 +285,42 @@ body {
   z-index: 6;
 }
 
+.open-chant {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 540px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.open-chant span {
+  display: inline-block;
+  font-family: 'Luckiest Guy', display;
+  font-weight: 400;
+  font-size: 112px;
+  line-height: 1;
+  letter-spacing: 1px;
+  color: #fff7df;
+  -webkit-text-stroke: 5px #1a123e;
+  paint-order: stroke fill;
+  text-shadow: 0 10px 0 #0b1030, 0 20px 32px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.open-chant span:nth-child(2) {
+  color: #ffd166;
+}
+
+.open-chant span:nth-child(3) {
+  color: #ff9cc2;
+}
+
 .open-wrap {
   position: absolute;
   left: 0;

@@ -1,90 +1,115 @@
 [
   {
     "id": 1,
-    "display": "I joined BSc CSIT, but I was unsure. No connections, and I didn't know about events.",
-    "spoken": "I joined B.Sc. CSIT, but I was unsure. No connections, and I didn't know about events.",
+    "display": "In this valley, everyone who joins BSc CSIT is sure in life and confidence... but I am unsure in that form.",
+    "spoken": "In this valley, everyone who joins B.Sc. CSIT is sure in life and confidence, but I am unsure in that form.",
     "file": "line_01.mp3",
-    "bytes": 29232,
+    "bytes": 33552,
     "words": [
       {
-        "text": "I",
+        "text": "In",
         "start": 0.1,
-        "duration": 0.163458
-      },
-      {
-        "text": "joined",
-        "start": 0.273083,
-        "duration": 0.240375
-      },
-      {
-        "text": "B.Sc",
-        "start": 0.523083,
-        "duration": 0.682666
-      },
-      {
-        "text": "CSIT",
-        "start": 1.301916,
-        "duration": 0.625
-      },
-      {
-        "text": "but",
-        "start": 1.975,
         "duration": 0.134625
       },
       {
-        "text": "I",
-        "start": 2.11925,
-        "duration": 0.028833
+        "text": "this",
+        "start": 0.24425,
+        "duration": 0.115375
       },
       {
-        "text": "was",
-        "start": 2.157708,
+        "text": "valley",
+        "start": 0.36925,
+        "duration": 0.326916
+      },
+      {
+        "text": "everyone",
+        "start": 0.734625,
+        "duration": 0.288458
+      },
+      {
+        "text": "who",
+        "start": 1.032708,
         "duration": 0.125
       },
       {
-        "text": "unsure",
-        "start": 2.292291,
-        "duration": 0.365375
+        "text": "joins",
+        "start": 1.167291,
+        "duration": 0.307708
       },
       {
-        "text": "No",
-        "start": 2.925,
-        "duration": 0.153833
+        "text": "B.Sc",
+        "start": 1.484625,
+        "duration": 0.740375
       },
       {
-        "text": "connections",
-        "start": 3.088458,
-        "duration": 0.403833
+        "text": "CSIT",
+        "start": 2.36925,
+        "duration": 0.576916
       },
       {
-        "text": "and",
-        "start": 3.511541,
+        "text": "is",
+        "start": 2.95575,
         "duration": 0.096166
       },
       {
-        "text": "I",
-        "start": 3.617291,
-        "duration": 0.048083
-      },
-      {
-        "text": "didn't",
-        "start": 3.675,
-        "duration": 0.192291
-      },
-      {
-        "text": "know",
-        "start": 3.876916,
-        "duration": 0.163458
-      },
-      {
-        "text": "about",
-        "start": 4.05,
+        "text": "sure",
+        "start": 3.061541,
         "duration": 0.182708
       },
       {
-        "text": "events",
-        "start": 4.242291,
-        "duration": 0.346166
+        "text": "in",
+        "start": 3.253833,
+        "duration": 0.096166
+      },
+      {
+        "text": "life",
+        "start": 3.359625,
+        "duration": 0.278833
+      },
+      {
+        "text": "and",
+        "start": 3.648083,
+        "duration": 0.096166
+      },
+      {
+        "text": "confidence",
+        "start": 3.753833,
+        "duration": 0.471166
+      },
+      {
+        "text": "but",
+        "start": 4.24425,
+        "duration": 0.153833
+      },
+      {
+        "text": "I",
+        "start": 4.407708,
+        "duration": 0.038458
+      },
+      {
+        "text": "am",
+        "start": 4.45575,
+        "duration": 0.076916
+      },
+      {
+        "text": "unsure",
+        "start": 4.542291,
+        "duration": 0.278833
+      },
+      {
+        "text": "in",
+        "start": 4.83075,
+        "duration": 0.086541
+      },
+      {
+        "text": "that",
+        "start": 4.926916,
+        "duration": 0.125
+      },
+      {
+        "text": "form",
+        "start": 5.061541,
+        "duration": 0.259625
       }
     ]
   },

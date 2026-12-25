@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { buildWorlds } from './worlds.js';
 import { createOverlays } from './overlays.js';
+import { newToOld } from './timewarp.js';
 
 async function boot() {
 const WIDTH = 1080;
@@ -73,8 +74,11 @@ function renderNormal(which, fog) {
   renderer.render(scene, camera);
 }
 
-function route(t) {
-  // Shot 0 — opening: CSITAN one community across Kathmandu Valley (0.00-5.00)
+function route(newT) {
+  // Worlds & their absolute beat timings stay authored on the original
+  // semantic clock; remap the revised timeline through the shared anchors.
+  let t = newToOld(newT);
+  // Shot 0 — opening: autotuned huss hook + valley-wide BSc CSIT framing (0.00-6.34)
   if (t < 5.0) {
     hideWorlds();
     resetCameraAspect();

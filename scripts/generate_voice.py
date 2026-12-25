@@ -9,8 +9,8 @@ import edge_tts
 LINES = [
     {
         "id": 1,
-        "display": "I joined BSc CSIT, but I was unsure. No connections, and I didn't know about events.",
-        "spoken": "I joined B.Sc. CSIT, but I was unsure. No connections, and I didn't know about events.",
+        "display": "In this valley, everyone who joins BSc CSIT is sure in life and confidence... but I am unsure in that form.",
+        "spoken": "In this valley, everyone who joins B.Sc. CSIT is sure in life and confidence, but I am unsure in that form.",
     },
     {
         "id": 2,

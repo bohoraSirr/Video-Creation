@@ -16,10 +16,27 @@ ROOT = Path(__file__).resolve().parent.parent
 FFMPEG = ROOT / "node_modules" / "ffmpeg-static" / "ffmpeg.exe"
 AUDIO = ROOT / "public" / "audio"
 VO_DIR = AUDIO / "vo"
+TREND_DIR = AUDIO / "trend"
 SR = 48000
 DUR = 44.80
 N = int(round(SR * DUR))
 rng = np.random.default_rng(20261224)
+
+# Score/SFX cues below stay authored on the original semantic 44.8s clock.
+# Map every event start onto the revised opening-huss timeline.
+_ANCHORS = json.loads((ROOT / "public" / "retime.json").read_text(encoding="utf-8"))["anchors"]
+
+
+def old_to_new(x):
+    if x <= _ANCHORS[0]["old"]:
+        return _ANCHORS[0]["new"]
+    if x >= _ANCHORS[-1]["old"]:
+        return _ANCHORS[-1]["new"]
+    for a, b in zip(_ANCHORS, _ANCHORS[1:]):
+        if x <= b["old"]:
+            p = (x - a["old"]) / (b["old"] - a["old"])
+            return a["new"] + p * (b["new"] - a["new"])
+    return _ANCHORS[-1]["new"]
 
 
 def t_axis(dur):
@@ -50,8 +67,10 @@ def fade_edges(x, attack=0.005, release=0.02):
     return x
 
 
-def add(buf, start, sig, gain=1.0, pan=0.0):
-    """Add mono signal into stereo buffer at start seconds."""
+def add(buf, start, sig, gain=1.0, pan=0.0, warp=True):
+    """Add mono signal into stereo buffer at start seconds (old clock by default)."""
+    if warp:
+        start = old_to_new(start)
     i = int(round(start * SR))
     if i >= len(buf):
         return
@@ -66,10 +85,15 @@ def add(buf, start, sig, gain=1.0, pan=0.0):
     buf[i : i + n, 1] += sig[:n] * gain * math.sin(angle)
 
 
-def add_center(buf, start, sig, gain=1.0):
+def add_center(buf, start, sig, gain=1.0, warp=True):
+    if warp:
+        start = old_to_new(start)
     i = int(round(start * SR))
     if i >= len(buf):
         return
+    if i < 0:
+        sig = sig[-i:]
+        i = 0
     n = min(len(sig), len(buf) - i)
     if n > 0:
         buf[i : i + n, 0] += sig[:n] * gain
@@ -287,7 +311,7 @@ def main():
         if peak > 0.92:
             sig *= 0.92 / peak
         start = line["audioStart"]
-        add_center(vo, start, sig, 1.0)
+        add_center(vo, start, sig, 1.0, warp=False)
         word_end = line["end"] + 0.12
         i0 = max(0, int((line["start"] - 0.08) * SR))
         i1 = min(N, int(word_end * SR))
@@ -326,13 +350,18 @@ def main():
         add_center(music, t + tail, kick_soft, gain * 0.56)
 
     def add_chord_pad(start, dur, notes, gain=0.075, bright=0.78, high_gain=0.032, attack=0.55, release=0.8):
-        add(music, start, make_pad([midi(n) for n in notes], dur + 0.42, attack=attack, release=release, bright=bright), gain, -0.34)
-        add(music, start, make_pad([midi(n + 12) for n in notes[-2:]], dur + 0.42, attack=attack * 1.35, release=release * 0.9, bright=bright * 1.1), high_gain, 0.38)
+        # Stretch pad length with the local timeline density (opening is wider).
+        ns = old_to_new(start)
+        nd = old_to_new(start + dur) - ns
+        add(music, ns, make_pad([midi(n) for n in notes], nd + 0.42, attack=attack, release=release, bright=bright), gain, -0.34, warp=False)
+        add(music, ns, make_pad([midi(n + 12) for n in notes[-2:]], nd + 0.42, attack=attack * 1.35, release=release * 0.9, bright=bright * 1.1), high_gain, 0.38, warp=False)
 
     def add_bass_bed(start, dur, root, gain=0.13):
-        add_center(music, start, make_bass(midi(root + 12), min(1.35, dur)), gain)
+        ns = old_to_new(start)
+        nd = old_to_new(start + dur) - ns
+        add_center(music, ns, make_bass(midi(root + 12), min(1.35, dur)), gain, warp=False)
         # warm sustained low octave underneath the piano
-        add(music, start, make_pad([midi(root + 12)], dur + 0.25, attack=0.22, release=0.5, bright=0.18), gain * 0.52, -0.1)
+        add(music, ns, make_pad([midi(root + 12)], nd + 0.25, attack=0.22, release=0.5, bright=0.18), gain * 0.52, -0.1, warp=False)
 
     # ===================== SECTION A (0 - 29.78): honesty, doubt, discovery =====================
     # A1 0-5: tender, sparse piano: "I joined BSc CSIT, but I was unsure."
@@ -592,6 +621,29 @@ def main():
     # one week later page/whoosh
     add(fx, 29.04, make_whoosh(0.36, 0.6), 0.085, pan=-0.08)
 
+    # ===================== Opening trend chant: HUSS! HUSS! HUSS! =====================
+    # Skill-provided auto-tuned huss asset; 0.30-1.04s holds the three-beat chant.
+    # Placed on the new clock at 0.08s, right before the opening voiceover at 0.90s.
+    huss = np.zeros((N, 2), dtype=np.float64)
+    huss_wav = wav_cache / "huss_intro.wav"
+    subprocess.run(
+        [str(FFMPEG), "-y", "-loglevel", "error", "-ss", "0.30", "-t", "0.74",
+         "-i", str(TREND_DIR / "huss-huss-huss.mp3"), "-ac", "1", "-ar", str(SR), str(huss_wav)],
+        check=True,
+    )
+    huss_sig = load_wav_mono(huss_wav)
+    huss_sig = fade_edges(fft_filter(huss_sig, 95, None), 0.006, 0.06)
+    huss_sig *= 0.135 / rms(huss_sig)
+    huss_peak = np.max(np.abs(huss_sig))
+    if huss_peak > 0.64:
+        huss_sig *= 0.64 / huss_peak
+    CHANT_START = 0.08
+    add_center(huss, CHANT_START, huss_sig, 1.0, warp=False)
+    # short stereo echo tail for the auto-tuned arena-chant feel
+    add(huss, CHANT_START + 0.115, huss_sig, 0.24, pan=-0.38, warp=False)
+    add(huss, CHANT_START + 0.235, huss_sig, 0.12, pan=0.42, warp=False)
+    print("Huss intro: rms 0.135 peak", round(float(huss_peak), 2), "at", CHANT_START, "s")
+
     # ===================== Transitions / micro-cut whooshes =====================
     transition_times = [5.00, 8.50, 10.40, 17.52, 20.30, 22.27, 25.00, 27.25, 29.02, 31.15,
                         33.00, 33.95, 34.65, 35.70, 39.05]
@@ -610,14 +662,14 @@ def main():
     music *= duck_music[:, None]
     fx *= duck_fx[:, None]
 
-    mix = vo * 1.0 + music * 0.90 + fx * 0.70
+    mix = vo * 1.0 + music * 0.90 + fx * 0.70 + huss * 0.96
     # global fades
     fi = int(0.06 * SR)
     fo = int(0.32 * SR)
     mix[:fi] *= np.linspace(0, 1, fi)[:, None]
     mix[-fo:] *= np.linspace(1, 0, fo)[:, None] ** 1.2
 
-    print("Vo RMS:", round(rms(vo), 4), "Music RMS:", round(rms(music), 4), "FX RMS:", round(rms(fx), 4), "Mix RMS:", round(rms(mix), 4))
+    print("Vo RMS:", round(rms(vo), 4), "Huss RMS:", round(rms(huss), 4), "Music RMS:", round(rms(music), 4), "FX RMS:", round(rms(fx), 4), "Mix RMS:", round(rms(mix), 4))
     peak = np.max(np.abs(mix))
     print("Raw mix peak:", round(float(peak), 4))
     raw_path = AUDIO / "mix_raw.wav"

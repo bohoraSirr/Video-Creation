@@ -10,90 +10,90 @@
       "id": 1,
       "name": "Joined CSIT",
       "start": 0.0,
-      "end": 5.0,
+      "end": 6.34,
       "set": "campus"
     },
     {
       "id": 2,
       "name": "First Day",
-      "start": 5.0,
-      "end": 8.5,
+      "start": 6.34,
+      "end": 9.94,
       "set": "classroom"
     },
     {
       "id": 3,
       "name": "Hesitation",
-      "start": 8.5,
-      "end": 10.35,
+      "start": 9.94,
+      "end": 11.73,
       "set": "classroom"
     },
     {
       "id": 4,
       "name": "Instagram Community Post",
-      "start": 10.35,
-      "end": 17.52,
+      "start": 11.73,
+      "end": 18.87,
       "set": "corridor"
     },
     {
       "id": 5,
       "name": "Self Doubt",
-      "start": 17.52,
-      "end": 20.3,
+      "start": 18.87,
+      "end": 21.62,
       "set": "corridor"
     },
     {
       "id": 6,
       "name": "The Risk",
-      "start": 20.3,
-      "end": 22.27,
+      "start": 21.62,
+      "end": 23.56,
       "set": "corridor"
     },
     {
       "id": 7,
       "name": "Submit",
-      "start": 22.27,
-      "end": 25.02,
+      "start": 23.56,
+      "end": 26.29,
       "set": "corridor"
     },
     {
       "id": 8,
       "name": "Interview Call",
-      "start": 25.02,
-      "end": 27.28,
+      "start": 26.29,
+      "end": 28.55,
       "set": "corridor"
     },
     {
       "id": 9,
       "name": "Interview",
-      "start": 27.28,
-      "end": 29.02,
+      "start": 28.55,
+      "end": 30.24,
       "set": "interview"
     },
     {
       "id": 10,
       "name": "One Week Later Selected EM",
-      "start": 29.02,
-      "end": 31.15,
+      "start": 30.24,
+      "end": 31.95,
       "set": "corridor"
     },
     {
       "id": 11,
       "name": "Impact Montage",
-      "start": 31.15,
-      "end": 35.7,
+      "start": 31.95,
+      "end": 36.2,
       "set": "growth"
     },
     {
       "id": 12,
       "name": "Before After",
-      "start": 35.7,
-      "end": 39.05,
+      "start": 36.2,
+      "end": 39.5,
       "set": "split"
     },
     {
       "id": 13,
       "name": "Call To Action",
-      "start": 39.05,
+      "start": 39.5,
       "end": 44.8,
       "set": "cta"
     }
@@ -101,260 +101,348 @@
   "lines": [
     {
       "id": 1,
-      "display": "I joined BSc CSIT, but I was unsure. No connections, and I didn't know about events.",
-      "spoken": "I joined B.Sc. CSIT, but I was unsure. No connections, and I didn't know about events.",
+      "display": "In this valley, everyone who joins BSc CSIT is sure in life and confidence... but I am unsure in that form.",
+      "spoken": "In this valley, everyone who joins B.Sc. CSIT is sure in life and confidence, but I am unsure in that form.",
       "file": "line_01.mp3",
-      "audioStart": 0.0,
-      "start": 0.1,
-      "end": 4.5885,
+      "audioStart": 0.8,
+      "start": 0.9,
+      "end": 6.1212,
       "words": [
         {
-          "spoken": "I",
-          "text": "I",
-          "start": 0.1,
-          "end": 0.2635,
-          "duration": 0.1635
+          "spoken": "In",
+          "text": "In",
+          "start": 0.9,
+          "end": 1.0346,
+          "duration": 0.1346
         },
         {
-          "spoken": "joined",
-          "text": "Joined",
-          "start": 0.2731,
-          "end": 0.5135,
-          "duration": 0.2404
+          "spoken": "this",
+          "text": "This",
+          "start": 1.0443,
+          "end": 1.1596,
+          "duration": 0.1154
+        },
+        {
+          "spoken": "valley",
+          "text": "Valley,",
+          "start": 1.1693,
+          "end": 1.4962,
+          "duration": 0.3269
+        },
+        {
+          "spoken": "everyone",
+          "text": "Everyone",
+          "start": 1.5346,
+          "end": 1.8231,
+          "duration": 0.2885
+        },
+        {
+          "spoken": "who",
+          "text": "Who",
+          "start": 1.8327,
+          "end": 1.9577,
+          "duration": 0.125
+        },
+        {
+          "spoken": "joins",
+          "text": "Joins",
+          "start": 1.9673,
+          "end": 2.275,
+          "duration": 0.3077
         },
         {
           "spoken": "B.Sc",
           "text": "BSc",
-          "start": 0.5231,
-          "end": 1.2057,
-          "duration": 0.6827
+          "start": 2.2846,
+          "end": 3.025,
+          "duration": 0.7404
         },
         {
           "spoken": "CSIT",
-          "text": "CSIT,",
-          "start": 1.3019,
-          "end": 1.9269,
-          "duration": 0.625
+          "text": "CSIT",
+          "start": 3.1692,
+          "end": 3.7462,
+          "duration": 0.5769
         },
         {
-          "spoken": "but",
-          "text": "But",
-          "start": 1.975,
-          "end": 2.1096,
-          "duration": 0.1346
+          "spoken": "is",
+          "text": "Is",
+          "start": 3.7557,
+          "end": 3.8519,
+          "duration": 0.0962
         },
         {
-          "spoken": "I",
-          "text": "I",
-          "start": 2.1193,
-          "end": 2.1481,
-          "duration": 0.0288
+          "spoken": "sure",
+          "text": "Sure",
+          "start": 3.8615,
+          "end": 4.0442,
+          "duration": 0.1827
         },
         {
-          "spoken": "was",
-          "text": "Was",
-          "start": 2.1577,
-          "end": 2.2827,
-          "duration": 0.125
+          "spoken": "in",
+          "text": "In",
+          "start": 4.0538,
+          "end": 4.15,
+          "duration": 0.0962
         },
         {
-          "spoken": "unsure",
-          "text": "unsure.",
-          "start": 2.2923,
-          "end": 2.6577,
-          "duration": 0.3654
-        },
-        {
-          "spoken": "No",
-          "text": "No",
-          "start": 2.925,
-          "end": 3.0788,
-          "duration": 0.1538
-        },
-        {
-          "spoken": "connections",
-          "text": "connections,",
-          "start": 3.0885,
-          "end": 3.4923,
-          "duration": 0.4038
+          "spoken": "life",
+          "text": "Life",
+          "start": 4.1596,
+          "end": 4.4385,
+          "duration": 0.2788
         },
         {
           "spoken": "and",
           "text": "And",
-          "start": 3.5115,
-          "end": 3.6077,
+          "start": 4.4481,
+          "end": 4.5442,
           "duration": 0.0962
+        },
+        {
+          "spoken": "confidence",
+          "text": "confidence...",
+          "start": 4.5538,
+          "end": 5.025,
+          "duration": 0.4712
+        },
+        {
+          "spoken": "but",
+          "text": "But",
+          "start": 5.0442,
+          "end": 5.1981,
+          "duration": 0.1538
         },
         {
           "spoken": "I",
           "text": "I",
-          "start": 3.6173,
-          "end": 3.6654,
-          "duration": 0.0481
+          "start": 5.2077,
+          "end": 5.2462,
+          "duration": 0.0385
         },
         {
-          "spoken": "didn't",
-          "text": "Didn't",
-          "start": 3.675,
-          "end": 3.8673,
-          "duration": 0.1923
+          "spoken": "am",
+          "text": "Am",
+          "start": 5.2557,
+          "end": 5.3327,
+          "duration": 0.0769
         },
         {
-          "spoken": "know",
-          "text": "Know",
-          "start": 3.8769,
-          "end": 4.0404,
-          "duration": 0.1635
+          "spoken": "unsure",
+          "text": "Unsure",
+          "start": 5.3423,
+          "end": 5.6211,
+          "duration": 0.2788
         },
         {
-          "spoken": "about",
-          "text": "About",
-          "start": 4.05,
-          "end": 4.2327,
-          "duration": 0.1827
+          "spoken": "in",
+          "text": "In",
+          "start": 5.6307,
+          "end": 5.7173,
+          "duration": 0.0865
         },
         {
-          "spoken": "events",
-          "text": "events.",
-          "start": 4.2423,
-          "end": 4.5885,
-          "duration": 0.3462
+          "spoken": "that",
+          "text": "That",
+          "start": 5.7269,
+          "end": 5.8519,
+          "duration": 0.125
+        },
+        {
+          "spoken": "form",
+          "text": "form.",
+          "start": 5.8615,
+          "end": 6.1212,
+          "duration": 0.2596
         }
       ],
       "chunks": [
         {
-          "start": 0.1,
-          "end": 1.975,
+          "start": 0.9,
+          "end": 1.5346,
           "words": [
             {
-              "spoken": "I",
-              "text": "I",
-              "start": 0.1,
-              "end": 0.2635,
-              "duration": 0.1635
+              "spoken": "In",
+              "text": "In",
+              "start": 0.9,
+              "end": 1.0346,
+              "duration": 0.1346
             },
             {
-              "spoken": "joined",
-              "text": "Joined",
-              "start": 0.2731,
-              "end": 0.5135,
-              "duration": 0.2404
+              "spoken": "this",
+              "text": "This",
+              "start": 1.0443,
+              "end": 1.1596,
+              "duration": 0.1154
             },
             {
-              "spoken": "B.Sc",
-              "text": "BSc",
-              "start": 0.5231,
-              "end": 1.2057,
-              "duration": 0.6827
-            },
-            {
-              "spoken": "CSIT",
-              "text": "CSIT,",
-              "start": 1.3019,
-              "end": 1.9269,
-              "duration": 0.625
+              "spoken": "valley",
+              "text": "Valley,",
+              "start": 1.1693,
+              "end": 1.4962,
+              "duration": 0.3269
             }
           ]
         },
         {
-          "start": 1.975,
-          "end": 2.925,
+          "start": 1.5346,
+          "end": 2.2846,
+          "words": [
+            {
+              "spoken": "everyone",
+              "text": "Everyone",
+              "start": 1.5346,
+              "end": 1.8231,
+              "duration": 0.2885
+            },
+            {
+              "spoken": "who",
+              "text": "Who",
+              "start": 1.8327,
+              "end": 1.9577,
+              "duration": 0.125
+            },
+            {
+              "spoken": "joins",
+              "text": "Joins",
+              "start": 1.9673,
+              "end": 2.275,
+              "duration": 0.3077
+            }
+          ]
+        },
+        {
+          "start": 2.2846,
+          "end": 3.7557,
+          "words": [
+            {
+              "spoken": "B.Sc",
+              "text": "BSc",
+              "start": 2.2846,
+              "end": 3.025,
+              "duration": 0.7404
+            },
+            {
+              "spoken": "CSIT",
+              "text": "CSIT",
+              "start": 3.1692,
+              "end": 3.7462,
+              "duration": 0.5769
+            }
+          ]
+        },
+        {
+          "start": 3.7557,
+          "end": 4.4481,
+          "words": [
+            {
+              "spoken": "is",
+              "text": "Is",
+              "start": 3.7557,
+              "end": 3.8519,
+              "duration": 0.0962
+            },
+            {
+              "spoken": "sure",
+              "text": "Sure",
+              "start": 3.8615,
+              "end": 4.0442,
+              "duration": 0.1827
+            },
+            {
+              "spoken": "in",
+              "text": "In",
+              "start": 4.0538,
+              "end": 4.15,
+              "duration": 0.0962
+            },
+            {
+              "spoken": "life",
+              "text": "Life",
+              "start": 4.1596,
+              "end": 4.4385,
+              "duration": 0.2788
+            }
+          ]
+        },
+        {
+          "start": 4.4481,
+          "end": 5.0442,
+          "words": [
+            {
+              "spoken": "and",
+              "text": "And",
+              "start": 4.4481,
+              "end": 4.5442,
+              "duration": 0.0962
+            },
+            {
+              "spoken": "confidence",
+              "text": "confidence...",
+              "start": 4.5538,
+              "end": 5.025,
+              "duration": 0.4712
+            }
+          ]
+        },
+        {
+          "start": 5.0442,
+          "end": 5.3423,
           "words": [
             {
               "spoken": "but",
               "text": "But",
-              "start": 1.975,
-              "end": 2.1096,
-              "duration": 0.1346
-            },
-            {
-              "spoken": "I",
-              "text": "I",
-              "start": 2.1193,
-              "end": 2.1481,
-              "duration": 0.0288
-            },
-            {
-              "spoken": "was",
-              "text": "Was",
-              "start": 2.1577,
-              "end": 2.2827,
-              "duration": 0.125
-            },
-            {
-              "spoken": "unsure",
-              "text": "unsure.",
-              "start": 2.2923,
-              "end": 2.6577,
-              "duration": 0.3654
-            }
-          ]
-        },
-        {
-          "start": 2.925,
-          "end": 3.6173,
-          "words": [
-            {
-              "spoken": "No",
-              "text": "No",
-              "start": 2.925,
-              "end": 3.0788,
+              "start": 5.0442,
+              "end": 5.1981,
               "duration": 0.1538
             },
             {
-              "spoken": "connections",
-              "text": "connections,",
-              "start": 3.0885,
-              "end": 3.4923,
-              "duration": 0.4038
+              "spoken": "I",
+              "text": "I",
+              "start": 5.2077,
+              "end": 5.2462,
+              "duration": 0.0385
             },
             {
-              "spoken": "and",
-              "text": "And",
-              "start": 3.5115,
-              "end": 3.6077,
-              "duration": 0.0962
+              "spoken": "am",
+              "text": "Am",
+              "start": 5.2557,
+              "end": 5.3327,
+              "duration": 0.0769
             }
           ]
         },
         {
-          "start": 3.6173,
-          "end": 4.8085,
+          "start": 5.3423,
+          "end": 6.3411,
           "words": [
             {
-              "spoken": "I",
-              "text": "I",
-              "start": 3.6173,
-              "end": 3.6654,
-              "duration": 0.0481
+              "spoken": "unsure",
+              "text": "Unsure",
+              "start": 5.3423,
+              "end": 5.6211,
+              "duration": 0.2788
             },
             {
-              "spoken": "didn't",
-              "text": "Didn't",
-              "start": 3.675,
-              "end": 3.8673,
-              "duration": 0.1923
+              "spoken": "in",
+              "text": "In",
+              "start": 5.6307,
+              "end": 5.7173,
+              "duration": 0.0865
             },
             {
-              "spoken": "know",
-              "text": "Know",
-              "start": 3.8769,
-              "end": 4.0404,
-              "duration": 0.1635
+              "spoken": "that",
+              "text": "That",
+              "start": 5.7269,
+              "end": 5.8519,
+              "duration": 0.125
             },
             {
-              "spoken": "about",
-              "text": "About",
-              "start": 4.05,
-              "end": 4.2327,
-              "duration": 0.1827
-            },
-            {
-              "spoken": "events",
-              "text": "events.",
-              "start": 4.2423,
-              "end": 4.5885,
-              "duration": 0.3462
+              "spoken": "form",
+              "text": "form.",
+              "start": 5.8615,
+              "end": 6.1212,
+              "duration": 0.2596
             }
           ]
         }
@@ -365,172 +453,172 @@
       "display": "First day of BSc CSIT. Everyone else sounded so sure.",
       "spoken": "First day of B.Sc. CSIT. Everyone else sounded so sure.",
       "file": "line_02.mp3",
-      "audioStart": 4.9,
-      "start": 5.0,
-      "end": 8.4212,
+      "audioStart": 6.36,
+      "start": 6.46,
+      "end": 9.8812,
       "words": [
         {
           "spoken": "First",
           "text": "First",
-          "start": 5.0,
-          "end": 5.3077,
+          "start": 6.46,
+          "end": 6.7677,
           "duration": 0.3077
         },
         {
           "spoken": "day",
           "text": "Day",
-          "start": 5.3173,
-          "end": 5.4135,
+          "start": 6.7773,
+          "end": 6.8735,
           "duration": 0.0962
         },
         {
           "spoken": "of",
           "text": "Of",
-          "start": 5.4231,
-          "end": 5.4808,
+          "start": 6.8831,
+          "end": 6.9408,
           "duration": 0.0577
         },
         {
           "spoken": "B.Sc",
           "text": "BSc",
-          "start": 5.4904,
-          "end": 6.1731,
+          "start": 6.9504,
+          "end": 7.6331,
           "duration": 0.6827
         },
         {
           "spoken": "CSIT",
           "text": "CSIT.",
-          "start": 6.3077,
-          "end": 6.9904,
+          "start": 7.7677,
+          "end": 8.4504,
           "duration": 0.6827
         },
         {
           "spoken": "Everyone",
           "text": "Everyone",
-          "start": 7.2577,
-          "end": 7.575,
+          "start": 8.7177,
+          "end": 9.035,
           "duration": 0.3173
         },
         {
           "spoken": "else",
           "text": "Else",
-          "start": 7.5846,
-          "end": 7.7193,
+          "start": 9.0446,
+          "end": 9.1792,
           "duration": 0.1346
         },
         {
           "spoken": "sounded",
           "text": "Sounded",
-          "start": 7.7288,
-          "end": 7.9788,
+          "start": 9.1888,
+          "end": 9.4388,
           "duration": 0.25
         },
         {
           "spoken": "so",
           "text": "So",
-          "start": 7.9885,
-          "end": 8.1423,
+          "start": 9.4485,
+          "end": 9.6023,
           "duration": 0.1538
         },
         {
           "spoken": "sure",
           "text": "sure.",
-          "start": 8.1519,
-          "end": 8.4212,
+          "start": 9.6119,
+          "end": 9.8812,
           "duration": 0.2692
         }
       ],
       "chunks": [
         {
-          "start": 5.0,
-          "end": 5.4231,
+          "start": 6.46,
+          "end": 6.8831,
           "words": [
             {
               "spoken": "First",
               "text": "First",
-              "start": 5.0,
-              "end": 5.3077,
+              "start": 6.46,
+              "end": 6.7677,
               "duration": 0.3077
             },
             {
               "spoken": "day",
               "text": "Day",
-              "start": 5.3173,
-              "end": 5.4135,
+              "start": 6.7773,
+              "end": 6.8735,
               "duration": 0.0962
             }
           ]
         },
         {
-          "start": 5.4231,
-          "end": 7.2577,
+          "start": 6.8831,
+          "end": 8.7177,
           "words": [
             {
               "spoken": "of",
               "text": "Of",
-              "start": 5.4231,
-              "end": 5.4808,
+              "start": 6.8831,
+              "end": 6.9408,
               "duration": 0.0577
             },
             {
               "spoken": "B.Sc",
               "text": "BSc",
-              "start": 5.4904,
-              "end": 6.1731,
+              "start": 6.9504,
+              "end": 7.6331,
               "duration": 0.6827
             },
             {
               "spoken": "CSIT",
               "text": "CSIT.",
-              "start": 6.3077,
-              "end": 6.9904,
+              "start": 7.7677,
+              "end": 8.4504,
               "duration": 0.6827
             }
           ]
         },
         {
-          "start": 7.2577,
-          "end": 7.7288,
+          "start": 8.7177,
+          "end": 9.1888,
           "words": [
             {
               "spoken": "Everyone",
               "text": "Everyone",
-              "start": 7.2577,
-              "end": 7.575,
+              "start": 8.7177,
+              "end": 9.035,
               "duration": 0.3173
             },
             {
               "spoken": "else",
               "text": "Else",
-              "start": 7.5846,
-              "end": 7.7193,
+              "start": 9.0446,
+              "end": 9.1792,
               "duration": 0.1346
             }
           ]
         },
         {
-          "start": 7.7288,
-          "end": 8.6411,
+          "start": 9.1888,
+          "end": 10.1011,
           "words": [
             {
               "spoken": "sounded",
               "text": "Sounded",
-              "start": 7.7288,
-              "end": 7.9788,
+              "start": 9.1888,
+              "end": 9.4388,
               "duration": 0.25
             },
             {
               "spoken": "so",
               "text": "So",
-              "start": 7.9885,
-              "end": 8.1423,
+              "start": 9.4485,
+              "end": 9.6023,
               "duration": 0.1538
             },
             {
               "spoken": "sure",
               "text": "sure.",
-              "start": 8.1519,
-              "end": 8.4212,
+              "start": 9.6119,
+              "end": 9.8812,
               "duration": 0.2692
             }
           ]
@@ -542,138 +630,138 @@
       "display": "I had ideas... but I kept doubting myself.",
       "spoken": "I had ideas... but I kept doubting myself.",
       "file": "line_03.mp3",
-      "audioStart": 8.45,
-      "start": 8.55,
-      "end": 10.2231,
+      "audioStart": 9.89,
+      "start": 9.99,
+      "end": 11.6631,
       "words": [
         {
           "spoken": "I",
           "text": "I",
-          "start": 8.55,
-          "end": 8.6943,
+          "start": 9.99,
+          "end": 10.1342,
           "duration": 0.1442
         },
         {
           "spoken": "had",
           "text": "Had",
-          "start": 8.7038,
-          "end": 8.8385,
+          "start": 10.1438,
+          "end": 10.2785,
           "duration": 0.1346
         },
         {
           "spoken": "ideas",
           "text": "ideas...",
-          "start": 8.8481,
-          "end": 9.1942,
+          "start": 10.2881,
+          "end": 10.6342,
           "duration": 0.3462
         },
         {
           "spoken": "but",
           "text": "But",
-          "start": 9.2135,
-          "end": 9.3192,
+          "start": 10.6535,
+          "end": 10.7592,
           "duration": 0.1057
         },
         {
           "spoken": "I",
           "text": "I",
-          "start": 9.3288,
-          "end": 9.3769,
+          "start": 10.7688,
+          "end": 10.8169,
           "duration": 0.0481
         },
         {
           "spoken": "kept",
           "text": "Kept",
-          "start": 9.3865,
-          "end": 9.5981,
+          "start": 10.8265,
+          "end": 11.0381,
           "duration": 0.2115
         },
         {
           "spoken": "doubting",
           "text": "Doubting",
-          "start": 9.6077,
-          "end": 9.8192,
+          "start": 11.0477,
+          "end": 11.2592,
           "duration": 0.2115
         },
         {
           "spoken": "myself",
           "text": "myself.",
-          "start": 9.8288,
-          "end": 10.2231,
+          "start": 11.2688,
+          "end": 11.6631,
           "duration": 0.3942
         }
       ],
       "chunks": [
         {
-          "start": 8.55,
-          "end": 9.2135,
+          "start": 9.99,
+          "end": 10.6535,
           "words": [
             {
               "spoken": "I",
               "text": "I",
-              "start": 8.55,
-              "end": 8.6943,
+              "start": 9.99,
+              "end": 10.1342,
               "duration": 0.1442
             },
             {
               "spoken": "had",
               "text": "Had",
-              "start": 8.7038,
-              "end": 8.8385,
+              "start": 10.1438,
+              "end": 10.2785,
               "duration": 0.1346
             },
             {
               "spoken": "ideas",
               "text": "ideas...",
-              "start": 8.8481,
-              "end": 9.1942,
+              "start": 10.2881,
+              "end": 10.6342,
               "duration": 0.3462
             }
           ]
         },
         {
-          "start": 9.2135,
-          "end": 9.6077,
+          "start": 10.6535,
+          "end": 11.0477,
           "words": [
             {
               "spoken": "but",
               "text": "But",
-              "start": 9.2135,
-              "end": 9.3192,
+              "start": 10.6535,
+              "end": 10.7592,
               "duration": 0.1057
             },
             {
               "spoken": "I",
               "text": "I",
-              "start": 9.3288,
-              "end": 9.3769,
+              "start": 10.7688,
+              "end": 10.8169,
               "duration": 0.0481
             },
             {
               "spoken": "kept",
               "text": "Kept",
-              "start": 9.3865,
-              "end": 9.5981,
+              "start": 10.8265,
+              "end": 11.0381,
               "duration": 0.2115
             }
           ]
         },
         {
-          "start": 9.6077,
-          "end": 10.443,
+          "start": 11.0477,
+          "end": 11.883,
           "words": [
             {
               "spoken": "doubting",
               "text": "Doubting",
-              "start": 9.6077,
-              "end": 9.8192,
+              "start": 11.0477,
+              "end": 11.2592,
               "duration": 0.2115
             },
             {
               "spoken": "myself",
               "text": "myself.",
-              "start": 9.8288,
-              "end": 10.2231,
+              "start": 11.2688,
+              "end": 11.6631,
               "duration": 0.3942
             }
           ]
@@ -685,310 +773,310 @@
       "display": "Then on Instagram... there it was. CSITAN: one community of BSc CSIT students across Kathmandu Valley. EM Form open.",
       "spoken": "Then on Instagram... there it was. See-sit-an: one community of B.Sc. CSIT students across Kathmandu Valley. E.M. Form open.",
       "file": "line_04.mp3",
-      "audioStart": 10.3,
-      "start": 10.4,
-      "end": 17.4558,
+      "audioStart": 11.68,
+      "start": 11.78,
+      "end": 18.8358,
       "words": [
         {
           "spoken": "Then",
           "text": "Then",
-          "start": 10.4,
-          "end": 10.6115,
+          "start": 11.78,
+          "end": 11.9915,
           "duration": 0.2115
         },
         {
           "spoken": "on",
           "text": "On",
-          "start": 10.6212,
-          "end": 10.7365,
+          "start": 12.0012,
+          "end": 12.1165,
           "duration": 0.1154
         },
         {
           "spoken": "Instagram",
           "text": "Instagram...",
-          "start": 10.7462,
-          "end": 11.1981,
+          "start": 12.1262,
+          "end": 12.5781,
           "duration": 0.4519
         },
         {
           "spoken": "there",
           "text": "There",
-          "start": 11.2365,
-          "end": 11.3615,
+          "start": 12.6165,
+          "end": 12.7415,
           "duration": 0.125
         },
         {
           "spoken": "it",
           "text": "It",
-          "start": 11.3712,
-          "end": 11.4289,
+          "start": 12.7512,
+          "end": 12.8089,
           "duration": 0.0577
         },
         {
           "spoken": "was",
           "text": "Was",
-          "start": 11.4385,
-          "end": 11.6981,
+          "start": 12.8185,
+          "end": 13.0781,
           "duration": 0.2596
         },
         {
           "spoken": "See-sit-an",
           "text": "CSITAN:",
-          "start": 11.9654,
-          "end": 12.4846,
+          "start": 13.3454,
+          "end": 13.8646,
           "duration": 0.5192
         },
         {
           "spoken": "one",
           "text": "One",
-          "start": 12.7154,
-          "end": 12.85,
+          "start": 14.0954,
+          "end": 14.23,
           "duration": 0.1346
         },
         {
           "spoken": "community",
           "text": "Community",
-          "start": 12.8596,
-          "end": 13.2731,
+          "start": 14.2396,
+          "end": 14.6531,
           "duration": 0.4135
         },
         {
           "spoken": "of",
           "text": "Of",
-          "start": 13.2827,
-          "end": 13.3596,
+          "start": 14.6627,
+          "end": 14.7396,
           "duration": 0.0769
         },
         {
           "spoken": "B.Sc",
           "text": "BSc",
-          "start": 13.3693,
-          "end": 14.0808,
+          "start": 14.7492,
+          "end": 15.4608,
           "duration": 0.7115
         },
         {
           "spoken": "CSIT",
           "text": "CSIT",
-          "start": 14.2923,
-          "end": 14.8788,
+          "start": 15.6723,
+          "end": 16.2588,
           "duration": 0.5865
         },
         {
           "spoken": "students",
           "text": "Students",
-          "start": 14.8885,
-          "end": 15.2923,
+          "start": 16.2685,
+          "end": 16.6723,
           "duration": 0.4038
         },
         {
           "spoken": "across",
           "text": "Across",
-          "start": 15.3115,
-          "end": 15.6481,
+          "start": 16.6915,
+          "end": 17.0281,
           "duration": 0.3365
         },
         {
           "spoken": "Kathmandu",
           "text": "Kathmandu",
-          "start": 15.6577,
-          "end": 16.1481,
+          "start": 17.0377,
+          "end": 17.5281,
           "duration": 0.4904
         },
         {
           "spoken": "Valley",
           "text": "Valley.",
-          "start": 16.1577,
-          "end": 16.427,
+          "start": 17.5377,
+          "end": 17.807,
           "duration": 0.2692
         },
         {
           "spoken": "E.M.",
           "text": "EM",
-          "start": 16.7058,
-          "end": 16.9365,
+          "start": 18.0858,
+          "end": 18.3165,
           "duration": 0.2308
         },
         {
           "spoken": "Form",
           "text": "Form",
-          "start": 16.9462,
-          "end": 17.1769,
+          "start": 18.3262,
+          "end": 18.5569,
           "duration": 0.2308
         },
         {
           "spoken": "open",
           "text": "open.",
-          "start": 17.2154,
-          "end": 17.4558,
+          "start": 18.5954,
+          "end": 18.8358,
           "duration": 0.2404
         }
       ],
       "chunks": [
         {
-          "start": 10.4,
-          "end": 11.2365,
+          "start": 11.78,
+          "end": 12.6165,
           "words": [
             {
               "spoken": "Then",
               "text": "Then",
-              "start": 10.4,
-              "end": 10.6115,
+              "start": 11.78,
+              "end": 11.9915,
               "duration": 0.2115
             },
             {
               "spoken": "on",
               "text": "On",
-              "start": 10.6212,
-              "end": 10.7365,
+              "start": 12.0012,
+              "end": 12.1165,
               "duration": 0.1154
             },
             {
               "spoken": "Instagram",
               "text": "Instagram...",
-              "start": 10.7462,
-              "end": 11.1981,
+              "start": 12.1262,
+              "end": 12.5781,
               "duration": 0.4519
             }
           ]
         },
         {
-          "start": 11.2365,
-          "end": 11.9654,
+          "start": 12.6165,
+          "end": 13.3454,
           "words": [
             {
               "spoken": "there",
               "text": "There",
-              "start": 11.2365,
-              "end": 11.3615,
+              "start": 12.6165,
+              "end": 12.7415,
               "duration": 0.125
             },
             {
               "spoken": "it",
               "text": "It",
-              "start": 11.3712,
-              "end": 11.4289,
+              "start": 12.7512,
+              "end": 12.8089,
               "duration": 0.0577
             },
             {
               "spoken": "was",
               "text": "Was",
-              "start": 11.4385,
-              "end": 11.6981,
+              "start": 12.8185,
+              "end": 13.0781,
               "duration": 0.2596
             }
           ]
         },
         {
-          "start": 11.9654,
-          "end": 13.2827,
+          "start": 13.3454,
+          "end": 14.6627,
           "words": [
             {
               "spoken": "See-sit-an",
               "text": "CSITAN:",
-              "start": 11.9654,
-              "end": 12.4846,
+              "start": 13.3454,
+              "end": 13.8646,
               "duration": 0.5192
             },
             {
               "spoken": "one",
               "text": "One",
-              "start": 12.7154,
-              "end": 12.85,
+              "start": 14.0954,
+              "end": 14.23,
               "duration": 0.1346
             },
             {
               "spoken": "community",
               "text": "Community",
-              "start": 12.8596,
-              "end": 13.2731,
+              "start": 14.2396,
+              "end": 14.6531,
               "duration": 0.4135
             }
           ]
         },
         {
-          "start": 13.2827,
-          "end": 15.3115,
+          "start": 14.6627,
+          "end": 16.6915,
           "words": [
             {
               "spoken": "of",
               "text": "Of",
-              "start": 13.2827,
-              "end": 13.3596,
+              "start": 14.6627,
+              "end": 14.7396,
               "duration": 0.0769
             },
             {
               "spoken": "B.Sc",
               "text": "BSc",
-              "start": 13.3693,
-              "end": 14.0808,
+              "start": 14.7492,
+              "end": 15.4608,
               "duration": 0.7115
             },
             {
               "spoken": "CSIT",
               "text": "CSIT",
-              "start": 14.2923,
-              "end": 14.8788,
+              "start": 15.6723,
+              "end": 16.2588,
               "duration": 0.5865
             },
             {
               "spoken": "students",
               "text": "Students",
-              "start": 14.8885,
-              "end": 15.2923,
+              "start": 16.2685,
+              "end": 16.6723,
               "duration": 0.4038
             }
           ]
         },
         {
-          "start": 15.3115,
-          "end": 16.7058,
+          "start": 16.6915,
+          "end": 18.0858,
           "words": [
             {
               "spoken": "across",
               "text": "Across",
-              "start": 15.3115,
-              "end": 15.6481,
+              "start": 16.6915,
+              "end": 17.0281,
               "duration": 0.3365
             },
             {
               "spoken": "Kathmandu",
               "text": "Kathmandu",
-              "start": 15.6577,
-              "end": 16.1481,
+              "start": 17.0377,
+              "end": 17.5281,
               "duration": 0.4904
             },
             {
               "spoken": "Valley",
               "text": "Valley.",
-              "start": 16.1577,
-              "end": 16.427,
+              "start": 17.5377,
+              "end": 17.807,
               "duration": 0.2692
             }
           ]
         },
         {
-          "start": 16.7058,
-          "end": 17.6758,
+          "start": 18.0858,
+          "end": 19.0558,
           "words": [
             {
               "spoken": "E.M.",
               "text": "EM",
-              "start": 16.7058,
-              "end": 16.9365,
+              "start": 18.0858,
+              "end": 18.3165,
               "duration": 0.2308
             },
             {
               "spoken": "Form",
               "text": "Form",
-              "start": 16.9462,
-              "end": 17.1769,
+              "start": 18.3262,
+              "end": 18.5569,
               "duration": 0.2308
             },
             {
               "spoken": "open",
               "text": "open.",
-              "start": 17.2154,
-              "end": 17.4558,
+              "start": 18.5954,
+              "end": 18.8358,
               "duration": 0.2404
             }
           ]
@@ -1000,152 +1088,152 @@
       "display": "My brain said, \"You? No skills. They'll reject you.\"",
       "spoken": "My brain said, You? No skills. They'll reject you.",
       "file": "line_05.mp3",
-      "audioStart": 17.5,
-      "start": 17.6,
-      "end": 20.2327,
+      "audioStart": 18.85,
+      "start": 18.95,
+      "end": 21.5827,
       "words": [
         {
           "spoken": "My",
           "text": "My",
-          "start": 17.6,
-          "end": 17.7827,
+          "start": 18.95,
+          "end": 19.1327,
           "duration": 0.1827
         },
         {
           "spoken": "brain",
           "text": "Brain",
-          "start": 17.7923,
-          "end": 18.0038,
+          "start": 19.1423,
+          "end": 19.3538,
           "duration": 0.2115
         },
         {
           "spoken": "said",
           "text": "said,",
-          "start": 18.0135,
-          "end": 18.2154,
+          "start": 19.3635,
+          "end": 19.5654,
           "duration": 0.2019
         },
         {
           "spoken": "You",
           "text": "You?",
-          "start": 18.2635,
-          "end": 18.4462,
+          "start": 19.6135,
+          "end": 19.7962,
           "duration": 0.1827
         },
         {
           "spoken": "No",
           "text": "No",
-          "start": 18.7135,
-          "end": 18.9057,
+          "start": 20.0635,
+          "end": 20.2557,
           "duration": 0.1923
         },
         {
           "spoken": "skills",
           "text": "skills.",
-          "start": 18.9154,
-          "end": 19.3385,
+          "start": 20.2654,
+          "end": 20.6885,
           "duration": 0.4231
         },
         {
           "spoken": "They'll",
           "text": "They'll",
-          "start": 19.6173,
-          "end": 19.8096,
+          "start": 20.9673,
+          "end": 21.1596,
           "duration": 0.1923
         },
         {
           "spoken": "reject",
           "text": "Reject",
-          "start": 19.8193,
-          "end": 20.0693,
+          "start": 21.1692,
+          "end": 21.4192,
           "duration": 0.25
         },
         {
           "spoken": "you",
           "text": "you.",
-          "start": 20.0788,
-          "end": 20.2327,
+          "start": 21.4288,
+          "end": 21.5827,
           "duration": 0.1538
         }
       ],
       "chunks": [
         {
-          "start": 17.6,
-          "end": 18.2635,
+          "start": 18.95,
+          "end": 19.6135,
           "words": [
             {
               "spoken": "My",
               "text": "My",
-              "start": 17.6,
-              "end": 17.7827,
+              "start": 18.95,
+              "end": 19.1327,
               "duration": 0.1827
             },
             {
               "spoken": "brain",
               "text": "Brain",
-              "start": 17.7923,
-              "end": 18.0038,
+              "start": 19.1423,
+              "end": 19.3538,
               "duration": 0.2115
             },
             {
               "spoken": "said",
               "text": "said,",
-              "start": 18.0135,
-              "end": 18.2154,
+              "start": 19.3635,
+              "end": 19.5654,
               "duration": 0.2019
             }
           ]
         },
         {
-          "start": 18.2635,
-          "end": 19.6173,
+          "start": 19.6135,
+          "end": 20.9673,
           "words": [
             {
               "spoken": "You",
               "text": "You?",
-              "start": 18.2635,
-              "end": 18.4462,
+              "start": 19.6135,
+              "end": 19.7962,
               "duration": 0.1827
             },
             {
               "spoken": "No",
               "text": "No",
-              "start": 18.7135,
-              "end": 18.9057,
+              "start": 20.0635,
+              "end": 20.2557,
               "duration": 0.1923
             },
             {
               "spoken": "skills",
               "text": "skills.",
-              "start": 18.9154,
-              "end": 19.3385,
+              "start": 20.2654,
+              "end": 20.6885,
               "duration": 0.4231
             }
           ]
         },
         {
-          "start": 19.6173,
-          "end": 20.4526,
+          "start": 20.9673,
+          "end": 21.8026,
           "words": [
             {
               "spoken": "They'll",
               "text": "They'll",
-              "start": 19.6173,
-              "end": 19.8096,
+              "start": 20.9673,
+              "end": 21.1596,
               "duration": 0.1923
             },
             {
               "spoken": "reject",
               "text": "Reject",
-              "start": 19.8193,
-              "end": 20.0693,
+              "start": 21.1692,
+              "end": 21.4192,
               "duration": 0.25
             },
             {
               "spoken": "you",
               "text": "you.",
-              "start": 20.0788,
-              "end": 20.2327,
+              "start": 21.4288,
+              "end": 21.5827,
               "duration": 0.1538
             }
           ]
@@ -1157,138 +1245,138 @@
       "display": "But what's the worst that could happen? Rejection?",
       "spoken": "But what's the worst that could happen? Rejection?",
       "file": "line_06.mp3",
-      "audioStart": 20.27,
-      "start": 20.37,
-      "end": 22.2046,
+      "audioStart": 21.59,
+      "start": 21.69,
+      "end": 23.5246,
       "words": [
         {
           "spoken": "But",
           "text": "But",
-          "start": 20.37,
-          "end": 20.495,
+          "start": 21.69,
+          "end": 21.815,
           "duration": 0.125
         },
         {
           "spoken": "what's",
           "text": "What's",
-          "start": 20.5046,
-          "end": 20.6585,
+          "start": 21.8246,
+          "end": 21.9785,
           "duration": 0.1538
         },
         {
           "spoken": "the",
           "text": "The",
-          "start": 20.6681,
-          "end": 20.745,
+          "start": 21.9881,
+          "end": 22.065,
           "duration": 0.0769
         },
         {
           "spoken": "worst",
           "text": "Worst",
-          "start": 20.7546,
-          "end": 20.9854,
+          "start": 22.0746,
+          "end": 22.3054,
           "duration": 0.2308
         },
         {
           "spoken": "that",
           "text": "That",
-          "start": 20.995,
-          "end": 21.0527,
+          "start": 22.315,
+          "end": 22.3727,
           "duration": 0.0577
         },
         {
           "spoken": "could",
           "text": "Could",
-          "start": 21.0623,
-          "end": 21.1392,
+          "start": 22.3823,
+          "end": 22.4592,
           "duration": 0.0769
         },
         {
           "spoken": "happen",
           "text": "happen?",
-          "start": 21.1488,
-          "end": 21.4469,
+          "start": 22.4688,
+          "end": 22.7669,
           "duration": 0.2981
         },
         {
           "spoken": "Rejection",
           "text": "Rejection?",
-          "start": 21.7142,
-          "end": 22.2046,
+          "start": 23.0343,
+          "end": 23.5246,
           "duration": 0.4904
         }
       ],
       "chunks": [
         {
-          "start": 20.37,
-          "end": 20.7546,
+          "start": 21.69,
+          "end": 22.0746,
           "words": [
             {
               "spoken": "But",
               "text": "But",
-              "start": 20.37,
-              "end": 20.495,
+              "start": 21.69,
+              "end": 21.815,
               "duration": 0.125
             },
             {
               "spoken": "what's",
               "text": "What's",
-              "start": 20.5046,
-              "end": 20.6585,
+              "start": 21.8246,
+              "end": 21.9785,
               "duration": 0.1538
             },
             {
               "spoken": "the",
               "text": "The",
-              "start": 20.6681,
-              "end": 20.745,
+              "start": 21.9881,
+              "end": 22.065,
               "duration": 0.0769
             }
           ]
         },
         {
-          "start": 20.7546,
-          "end": 21.1488,
+          "start": 22.0746,
+          "end": 22.4688,
           "words": [
             {
               "spoken": "worst",
               "text": "Worst",
-              "start": 20.7546,
-              "end": 20.9854,
+              "start": 22.0746,
+              "end": 22.3054,
               "duration": 0.2308
             },
             {
               "spoken": "that",
               "text": "That",
-              "start": 20.995,
-              "end": 21.0527,
+              "start": 22.315,
+              "end": 22.3727,
               "duration": 0.0577
             },
             {
               "spoken": "could",
               "text": "Could",
-              "start": 21.0623,
-              "end": 21.1392,
+              "start": 22.3823,
+              "end": 22.4592,
               "duration": 0.0769
             }
           ]
         },
         {
-          "start": 21.1488,
-          "end": 22.4246,
+          "start": 22.4688,
+          "end": 23.7447,
           "words": [
             {
               "spoken": "happen",
               "text": "happen?",
-              "start": 21.1488,
-              "end": 21.4469,
+              "start": 22.4688,
+              "end": 22.7669,
               "duration": 0.2981
             },
             {
               "spoken": "Rejection",
               "text": "Rejection?",
-              "start": 21.7142,
-              "end": 22.2046,
+              "start": 23.0343,
+              "end": 23.5246,
               "duration": 0.4904
             }
           ]
@@ -1300,166 +1388,166 @@
       "display": "So I filled it. Closed my eyes. And hit submit.",
       "spoken": "So I filled it. Closed my eyes. And hit submit.",
       "file": "line_07.mp3",
-      "audioStart": 22.24,
-      "start": 22.34,
-      "end": 24.8669,
+      "audioStart": 23.53,
+      "start": 23.63,
+      "end": 26.1569,
       "words": [
         {
           "spoken": "So",
           "text": "So",
-          "start": 22.34,
-          "end": 22.59,
+          "start": 23.63,
+          "end": 23.88,
           "duration": 0.25
         },
         {
           "spoken": "I",
           "text": "I",
-          "start": 22.5996,
-          "end": 22.6669,
+          "start": 23.8896,
+          "end": 23.9569,
           "duration": 0.0673
         },
         {
           "spoken": "filled",
           "text": "Filled",
-          "start": 22.6765,
-          "end": 22.8688,
+          "start": 23.9665,
+          "end": 24.1588,
           "duration": 0.1923
         },
         {
           "spoken": "it",
           "text": "it.",
-          "start": 22.8785,
-          "end": 22.965,
+          "start": 24.1685,
+          "end": 24.255,
           "duration": 0.0865
         },
         {
           "spoken": "Closed",
           "text": "Closed",
-          "start": 23.2323,
-          "end": 23.5207,
+          "start": 24.5223,
+          "end": 24.8107,
           "duration": 0.2885
         },
         {
           "spoken": "my",
           "text": "My",
-          "start": 23.5304,
-          "end": 23.6457,
+          "start": 24.8204,
+          "end": 24.9357,
           "duration": 0.1154
         },
         {
           "spoken": "eyes",
           "text": "eyes.",
-          "start": 23.6554,
-          "end": 23.9727,
+          "start": 24.9454,
+          "end": 25.2627,
           "duration": 0.3173
         },
         {
           "spoken": "And",
           "text": "And",
-          "start": 24.2515,
-          "end": 24.4246,
+          "start": 25.5415,
+          "end": 25.7146,
           "duration": 0.1731
         },
         {
           "spoken": "hit",
           "text": "Hit",
-          "start": 24.4342,
-          "end": 24.5689,
+          "start": 25.7242,
+          "end": 25.8589,
           "duration": 0.1346
         },
         {
           "spoken": "submit",
           "text": "submit.",
-          "start": 24.5785,
-          "end": 24.8669,
+          "start": 25.8685,
+          "end": 26.1569,
           "duration": 0.2885
         }
       ],
       "chunks": [
         {
-          "start": 22.34,
-          "end": 23.2323,
+          "start": 23.63,
+          "end": 24.5223,
           "words": [
             {
               "spoken": "So",
               "text": "So",
-              "start": 22.34,
-              "end": 22.59,
+              "start": 23.63,
+              "end": 23.88,
               "duration": 0.25
             },
             {
               "spoken": "I",
               "text": "I",
-              "start": 22.5996,
-              "end": 22.6669,
+              "start": 23.8896,
+              "end": 23.9569,
               "duration": 0.0673
             },
             {
               "spoken": "filled",
               "text": "Filled",
-              "start": 22.6765,
-              "end": 22.8688,
+              "start": 23.9665,
+              "end": 24.1588,
               "duration": 0.1923
             },
             {
               "spoken": "it",
               "text": "it.",
-              "start": 22.8785,
-              "end": 22.965,
+              "start": 24.1685,
+              "end": 24.255,
               "duration": 0.0865
             }
           ]
         },
         {
-          "start": 23.2323,
-          "end": 24.2515,
+          "start": 24.5223,
+          "end": 25.5415,
           "words": [
             {
               "spoken": "Closed",
               "text": "Closed",
-              "start": 23.2323,
-              "end": 23.5207,
+              "start": 24.5223,
+              "end": 24.8107,
               "duration": 0.2885
             },
             {
               "spoken": "my",
               "text": "My",
-              "start": 23.5304,
-              "end": 23.6457,
+              "start": 24.8204,
+              "end": 24.9357,
               "duration": 0.1154
             },
             {
               "spoken": "eyes",
               "text": "eyes.",
-              "start": 23.6554,
-              "end": 23.9727,
+              "start": 24.9454,
+              "end": 25.2627,
               "duration": 0.3173
             }
           ]
         },
         {
-          "start": 24.2515,
-          "end": 25.087,
+          "start": 25.5415,
+          "end": 26.377,
           "words": [
             {
               "spoken": "And",
               "text": "And",
-              "start": 24.2515,
-              "end": 24.4246,
+              "start": 25.5415,
+              "end": 25.7146,
               "duration": 0.1731
             },
             {
               "spoken": "hit",
               "text": "Hit",
-              "start": 24.4342,
-              "end": 24.5689,
+              "start": 25.7242,
+              "end": 25.8589,
               "duration": 0.1346
             },
             {
               "spoken": "submit",
               "text": "submit.",
-              "start": 24.5785,
-              "end": 24.8669,
+              "start": 25.8685,
+              "end": 26.1569,
               "duration": 0.2885
             }
           ]
@@ -1471,166 +1559,166 @@
       "display": "A day later... I got a call for an interview.",
       "spoken": "A day later... I got a call for an interview.",
       "file": "line_08.mp3",
-      "audioStart": 25.0,
-      "start": 25.1,
-      "end": 27.2327,
+      "audioStart": 26.27,
+      "start": 26.37,
+      "end": 28.5027,
       "words": [
         {
           "spoken": "A",
           "text": "A",
-          "start": 25.1,
-          "end": 25.2443,
+          "start": 26.37,
+          "end": 26.5143,
           "duration": 0.1442
         },
         {
           "spoken": "day",
           "text": "Day",
-          "start": 25.2538,
-          "end": 25.3788,
+          "start": 26.5238,
+          "end": 26.6488,
           "duration": 0.125
         },
         {
           "spoken": "later",
           "text": "later...",
-          "start": 25.3885,
-          "end": 25.6865,
+          "start": 26.6585,
+          "end": 26.9565,
           "duration": 0.2981
         },
         {
           "spoken": "I",
           "text": "I",
-          "start": 26.2038,
-          "end": 26.3385,
+          "start": 27.4738,
+          "end": 27.6085,
           "duration": 0.1346
         },
         {
           "spoken": "got",
           "text": "Got",
-          "start": 26.3481,
-          "end": 26.4635,
+          "start": 27.6181,
+          "end": 27.7335,
           "duration": 0.1154
         },
         {
           "spoken": "a",
           "text": "A",
-          "start": 26.4731,
-          "end": 26.5115,
+          "start": 27.7431,
+          "end": 27.7815,
           "duration": 0.0385
         },
         {
           "spoken": "call",
           "text": "Call",
-          "start": 26.5212,
-          "end": 26.7039,
+          "start": 27.7912,
+          "end": 27.9739,
           "duration": 0.1827
         },
         {
           "spoken": "for",
           "text": "For",
-          "start": 26.7135,
-          "end": 26.8192,
+          "start": 27.9835,
+          "end": 28.0892,
           "duration": 0.1057
         },
         {
           "spoken": "an",
           "text": "An",
-          "start": 26.8288,
-          "end": 26.8769,
+          "start": 28.0988,
+          "end": 28.1469,
           "duration": 0.0481
         },
         {
           "spoken": "interview",
           "text": "interview.",
-          "start": 26.8865,
-          "end": 27.2327,
+          "start": 28.1565,
+          "end": 28.5027,
           "duration": 0.3462
         }
       ],
       "chunks": [
         {
-          "start": 25.1,
-          "end": 26.2038,
+          "start": 26.37,
+          "end": 27.4738,
           "words": [
             {
               "spoken": "A",
               "text": "A",
-              "start": 25.1,
-              "end": 25.2443,
+              "start": 26.37,
+              "end": 26.5143,
               "duration": 0.1442
             },
             {
               "spoken": "day",
               "text": "Day",
-              "start": 25.2538,
-              "end": 25.3788,
+              "start": 26.5238,
+              "end": 26.6488,
               "duration": 0.125
             },
             {
               "spoken": "later",
               "text": "later...",
-              "start": 25.3885,
-              "end": 25.6865,
+              "start": 26.6585,
+              "end": 26.9565,
               "duration": 0.2981
             }
           ]
         },
         {
-          "start": 26.2038,
-          "end": 26.7135,
+          "start": 27.4738,
+          "end": 27.9835,
           "words": [
             {
               "spoken": "I",
               "text": "I",
-              "start": 26.2038,
-              "end": 26.3385,
+              "start": 27.4738,
+              "end": 27.6085,
               "duration": 0.1346
             },
             {
               "spoken": "got",
               "text": "Got",
-              "start": 26.3481,
-              "end": 26.4635,
+              "start": 27.6181,
+              "end": 27.7335,
               "duration": 0.1154
             },
             {
               "spoken": "a",
               "text": "A",
-              "start": 26.4731,
-              "end": 26.5115,
+              "start": 27.7431,
+              "end": 27.7815,
               "duration": 0.0385
             },
             {
               "spoken": "call",
               "text": "Call",
-              "start": 26.5212,
-              "end": 26.7039,
+              "start": 27.7912,
+              "end": 27.9739,
               "duration": 0.1827
             }
           ]
         },
         {
-          "start": 26.7135,
-          "end": 27.4527,
+          "start": 27.9835,
+          "end": 28.7227,
           "words": [
             {
               "spoken": "for",
               "text": "For",
-              "start": 26.7135,
-              "end": 26.8192,
+              "start": 27.9835,
+              "end": 28.0892,
               "duration": 0.1057
             },
             {
               "spoken": "an",
               "text": "An",
-              "start": 26.8288,
-              "end": 26.8769,
+              "start": 28.0988,
+              "end": 28.1469,
               "duration": 0.0481
             },
             {
               "spoken": "interview",
               "text": "interview.",
-              "start": 26.8865,
-              "end": 27.2327,
+              "start": 28.1565,
+              "end": 28.5027,
               "duration": 0.3462
             }
           ]
@@ -1642,124 +1730,124 @@
       "display": "I gave the interview with full honesty.",
       "spoken": "I gave the interview with full honesty.",
       "file": "line_09.mp3",
-      "audioStart": 27.25,
-      "start": 27.35,
-      "end": 28.8019,
+      "audioStart": 28.52,
+      "start": 28.62,
+      "end": 30.0719,
       "words": [
         {
           "spoken": "I",
           "text": "I",
-          "start": 27.35,
-          "end": 27.5038,
+          "start": 28.62,
+          "end": 28.7738,
           "duration": 0.1538
         },
         {
           "spoken": "gave",
           "text": "Gave",
-          "start": 27.5135,
-          "end": 27.6673,
+          "start": 28.7835,
+          "end": 28.9373,
           "duration": 0.1538
         },
         {
           "spoken": "the",
           "text": "The",
-          "start": 27.6769,
-          "end": 27.7346,
+          "start": 28.9469,
+          "end": 29.0046,
           "duration": 0.0577
         },
         {
           "spoken": "interview",
           "text": "Interview",
-          "start": 27.7443,
-          "end": 28.052,
+          "start": 29.0143,
+          "end": 29.322,
           "duration": 0.3077
         },
         {
           "spoken": "with",
           "text": "With",
-          "start": 28.0615,
-          "end": 28.1865,
+          "start": 29.3315,
+          "end": 29.4565,
           "duration": 0.125
         },
         {
           "spoken": "full",
           "text": "Full",
-          "start": 28.1962,
-          "end": 28.4173,
+          "start": 29.4662,
+          "end": 29.6873,
           "duration": 0.2212
         },
         {
           "spoken": "honesty",
           "text": "honesty.",
-          "start": 28.4269,
-          "end": 28.8019,
+          "start": 29.6969,
+          "end": 30.0719,
           "duration": 0.375
         }
       ],
       "chunks": [
         {
-          "start": 27.35,
-          "end": 27.6769,
+          "start": 28.62,
+          "end": 28.9469,
           "words": [
             {
               "spoken": "I",
               "text": "I",
-              "start": 27.35,
-              "end": 27.5038,
+              "start": 28.62,
+              "end": 28.7738,
               "duration": 0.1538
             },
             {
               "spoken": "gave",
               "text": "Gave",
-              "start": 27.5135,
-              "end": 27.6673,
+              "start": 28.7835,
+              "end": 28.9373,
               "duration": 0.1538
             }
           ]
         },
         {
-          "start": 27.6769,
-          "end": 28.0615,
+          "start": 28.9469,
+          "end": 29.3315,
           "words": [
             {
               "spoken": "the",
               "text": "The",
-              "start": 27.6769,
-              "end": 27.7346,
+              "start": 28.9469,
+              "end": 29.0046,
               "duration": 0.0577
             },
             {
               "spoken": "interview",
               "text": "Interview",
-              "start": 27.7443,
-              "end": 28.052,
+              "start": 29.0143,
+              "end": 29.322,
               "duration": 0.3077
             }
           ]
         },
         {
-          "start": 28.0615,
-          "end": 29.0219,
+          "start": 29.3315,
+          "end": 30.2919,
           "words": [
             {
               "spoken": "with",
               "text": "With",
-              "start": 28.0615,
-              "end": 28.1865,
+              "start": 29.3315,
+              "end": 29.4565,
               "duration": 0.125
             },
             {
               "spoken": "full",
               "text": "Full",
-              "start": 28.1962,
-              "end": 28.4173,
+              "start": 29.4662,
+              "end": 29.6873,
               "duration": 0.2212
             },
             {
               "spoken": "honesty",
               "text": "honesty.",
-              "start": 28.4269,
-              "end": 28.8019,
+              "start": 29.6969,
+              "end": 30.0719,
               "duration": 0.375
             }
           ]
@@ -1771,124 +1859,124 @@
       "display": "One week later... selected as an EM!",
       "spoken": "One week later... selected as an E.M.!",
       "file": "line_10.mp3",
-      "audioStart": 28.95,
-      "start": 29.05,
-      "end": 30.5788,
+      "audioStart": 30.17,
+      "start": 30.27,
+      "end": 31.7988,
       "words": [
         {
           "spoken": "One",
           "text": "One",
-          "start": 29.05,
-          "end": 29.2519,
+          "start": 30.27,
+          "end": 30.4719,
           "duration": 0.2019
         },
         {
           "spoken": "week",
           "text": "Week",
-          "start": 29.2615,
-          "end": 29.4346,
+          "start": 30.4815,
+          "end": 30.6546,
           "duration": 0.1731
         },
         {
           "spoken": "later",
           "text": "later...",
-          "start": 29.4443,
-          "end": 29.7231,
+          "start": 30.6642,
+          "end": 30.9431,
           "duration": 0.2788
         },
         {
           "spoken": "selected",
           "text": "Selected",
-          "start": 29.7807,
-          "end": 30.1557,
+          "start": 31.0007,
+          "end": 31.3757,
           "duration": 0.375
         },
         {
           "spoken": "as",
           "text": "As",
-          "start": 30.1654,
-          "end": 30.2423,
+          "start": 31.3854,
+          "end": 31.4623,
           "duration": 0.0769
         },
         {
           "spoken": "an",
           "text": "An",
-          "start": 30.2519,
-          "end": 30.3288,
+          "start": 31.4719,
+          "end": 31.5488,
           "duration": 0.0769
         },
         {
           "spoken": "E.M.",
           "text": "EM!",
-          "start": 30.3385,
-          "end": 30.5788,
+          "start": 31.5585,
+          "end": 31.7988,
           "duration": 0.2404
         }
       ],
       "chunks": [
         {
-          "start": 29.05,
-          "end": 29.7807,
+          "start": 30.27,
+          "end": 31.0007,
           "words": [
             {
               "spoken": "One",
               "text": "One",
-              "start": 29.05,
-              "end": 29.2519,
+              "start": 30.27,
+              "end": 30.4719,
               "duration": 0.2019
             },
             {
               "spoken": "week",
               "text": "Week",
-              "start": 29.2615,
-              "end": 29.4346,
+              "start": 30.4815,
+              "end": 30.6546,
               "duration": 0.1731
             },
             {
               "spoken": "later",
               "text": "later...",
-              "start": 29.4443,
-              "end": 29.7231,
+              "start": 30.6642,
+              "end": 30.9431,
               "duration": 0.2788
             }
           ]
         },
         {
-          "start": 29.7807,
-          "end": 30.1654,
+          "start": 31.0007,
+          "end": 31.3854,
           "words": [
             {
               "spoken": "selected",
               "text": "Selected",
-              "start": 29.7807,
-              "end": 30.1557,
+              "start": 31.0007,
+              "end": 31.3757,
               "duration": 0.375
             }
           ]
         },
         {
-          "start": 30.1654,
-          "end": 30.7989,
+          "start": 31.3854,
+          "end": 32.0189,
           "words": [
             {
               "spoken": "as",
               "text": "As",
-              "start": 30.1654,
-              "end": 30.2423,
+              "start": 31.3854,
+              "end": 31.4623,
               "duration": 0.0769
             },
             {
               "spoken": "an",
               "text": "An",
-              "start": 30.2519,
-              "end": 30.3288,
+              "start": 31.4719,
+              "end": 31.5488,
               "duration": 0.0769
             },
             {
               "spoken": "E.M.",
               "text": "EM!",
-              "start": 30.3385,
-              "end": 30.5788,
+              "start": 31.5585,
+              "end": 31.7988,
               "duration": 0.2404
             }
           ]
@@ -1900,248 +1988,248 @@
       "display": "That brave click changed everything. I organized events, met real people, and built real skills.",
       "spoken": "That brave click changed everything. I organized events, met real people, and built real skills.",
       "file": "line_11.mp3",
-      "audioStart": 31.2,
-      "start": 31.3,
-      "end": 35.3365,
+      "audioStart": 32.0,
+      "start": 32.1,
+      "end": 36.1365,
       "words": [
         {
           "spoken": "That",
           "text": "That",
-          "start": 31.3,
-          "end": 31.4731,
+          "start": 32.1,
+          "end": 32.2731,
           "duration": 0.1731
         },
         {
           "spoken": "brave",
           "text": "Brave",
-          "start": 31.4827,
-          "end": 31.6558,
+          "start": 32.2827,
+          "end": 32.4558,
           "duration": 0.1731
         },
         {
           "spoken": "click",
           "text": "Click",
-          "start": 31.6654,
-          "end": 31.8673,
+          "start": 32.4654,
+          "end": 32.6673,
           "duration": 0.2019
         },
         {
           "spoken": "changed",
           "text": "Changed",
-          "start": 31.8769,
-          "end": 32.2135,
+          "start": 32.6769,
+          "end": 33.0135,
           "duration": 0.3365
         },
         {
           "spoken": "everything",
           "text": "everything.",
-          "start": 32.2231,
-          "end": 32.5596,
+          "start": 33.0231,
+          "end": 33.3596,
           "duration": 0.3365
         },
         {
           "spoken": "I",
           "text": "I",
-          "start": 32.8269,
-          "end": 32.9807,
+          "start": 33.6269,
+          "end": 33.7807,
           "duration": 0.1538
         },
         {
           "spoken": "organized",
           "text": "Organized",
-          "start": 32.9904,
-          "end": 33.3846,
+          "start": 33.7904,
+          "end": 34.1846,
           "duration": 0.3942
         },
         {
           "spoken": "events",
           "text": "events,",
-          "start": 33.3942,
-          "end": 33.75,
+          "start": 34.1942,
+          "end": 34.55,
           "duration": 0.3558
         },
         {
           "spoken": "met",
           "text": "Met",
-          "start": 33.7788,
-          "end": 33.9423,
+          "start": 34.5788,
+          "end": 34.7423,
           "duration": 0.1635
         },
         {
           "spoken": "real",
           "text": "Real",
-          "start": 33.9519,
-          "end": 34.0962,
+          "start": 34.7519,
+          "end": 34.8962,
           "duration": 0.1442
         },
         {
           "spoken": "people",
           "text": "people,",
-          "start": 34.1058,
-          "end": 34.4423,
+          "start": 34.9057,
+          "end": 35.2423,
           "duration": 0.3365
         },
         {
           "spoken": "and",
           "text": "And",
-          "start": 34.5192,
-          "end": 34.5865,
+          "start": 35.3192,
+          "end": 35.3865,
           "duration": 0.0673
         },
         {
           "spoken": "built",
           "text": "Built",
-          "start": 34.5962,
-          "end": 34.7789,
+          "start": 35.3962,
+          "end": 35.5789,
           "duration": 0.1827
         },
         {
           "spoken": "real",
           "text": "Real",
-          "start": 34.7885,
-          "end": 34.9423,
+          "start": 35.5885,
+          "end": 35.7423,
           "duration": 0.1538
         },
         {
           "spoken": "skills",
           "text": "skills.",
-          "start": 34.9519,
-          "end": 35.3365,
+          "start": 35.7519,
+          "end": 36.1365,
           "duration": 0.3846
         }
       ],
       "chunks": [
         {
-          "start": 31.3,
-          "end": 31.8769,
+          "start": 32.1,
+          "end": 32.6769,
           "words": [
             {
               "spoken": "That",
               "text": "That",
-              "start": 31.3,
-              "end": 31.4731,
+              "start": 32.1,
+              "end": 32.2731,
               "duration": 0.1731
             },
             {
               "spoken": "brave",
               "text": "Brave",
-              "start": 31.4827,
-              "end": 31.6558,
+              "start": 32.2827,
+              "end": 32.4558,
               "duration": 0.1731
             },
             {
               "spoken": "click",
               "text": "Click",
-              "start": 31.6654,
-              "end": 31.8673,
+              "start": 32.4654,
+              "end": 32.6673,
               "duration": 0.2019
             }
           ]
         },
         {
-          "start": 31.8769,
-          "end": 32.8269,
+          "start": 32.6769,
+          "end": 33.6269,
           "words": [
             {
               "spoken": "changed",
               "text": "Changed",
-              "start": 31.8769,
-              "end": 32.2135,
+              "start": 32.6769,
+              "end": 33.0135,
               "duration": 0.3365
             },
             {
               "spoken": "everything",
               "text": "everything.",
-              "start": 32.2231,
-              "end": 32.5596,
+              "start": 33.0231,
+              "end": 33.3596,
               "duration": 0.3365
             }
           ]
         },
         {
-          "start": 32.8269,
-          "end": 33.7788,
+          "start": 33.6269,
+          "end": 34.5788,
           "words": [
             {
               "spoken": "I",
               "text": "I",
-              "start": 32.8269,
-              "end": 32.9807,
+              "start": 33.6269,
+              "end": 33.7807,
               "duration": 0.1538
             },
             {
               "spoken": "organized",
               "text": "Organized",
-              "start": 32.9904,
-              "end": 33.3846,
+              "start": 33.7904,
+              "end": 34.1846,
               "duration": 0.3942
             },
             {
               "spoken": "events",
               "text": "events,",
-              "start": 33.3942,
-              "end": 33.75,
+              "start": 34.1942,
+              "end": 34.55,
               "duration": 0.3558
             }
           ]
         },
         {
-          "start": 33.7788,
-          "end": 34.5192,
+          "start": 34.5788,
+          "end": 35.3192,
           "words": [
             {
               "spoken": "met",
               "text": "Met",
-              "start": 33.7788,
-              "end": 33.9423,
+              "start": 34.5788,
+              "end": 34.7423,
               "duration": 0.1635
             },
             {
               "spoken": "real",
               "text": "Real",
-              "start": 33.9519,
-              "end": 34.0962,
+              "start": 34.7519,
+              "end": 34.8962,
               "duration": 0.1442
             },
             {
               "spoken": "people",
               "text": "people,",
-              "start": 34.1058,
-              "end": 34.4423,
+              "start": 34.9057,
+              "end": 35.2423,
               "duration": 0.3365
             }
           ]
         },
         {
-          "start": 34.5192,
-          "end": 35.5565,
+          "start": 35.3192,
+          "end": 36.3565,
           "words": [
             {
               "spoken": "and",
               "text": "And",
-              "start": 34.5192,
-              "end": 34.5865,
+              "start": 35.3192,
+              "end": 35.3865,
               "duration": 0.0673
             },
             {
               "spoken": "built",
               "text": "Built",
-              "start": 34.5962,
-              "end": 34.7789,
+              "start": 35.3962,
+              "end": 35.5789,
               "duration": 0.1827
             },
             {
               "spoken": "real",
               "text": "Real",
-              "start": 34.7885,
-              "end": 34.9423,
+              "start": 35.5885,
+              "end": 35.7423,
               "duration": 0.1538
             },
             {
               "spoken": "skills",
               "text": "skills.",
-              "start": 34.9519,
-              "end": 35.3365,
+              "start": 35.7519,
+              "end": 36.1365,
               "duration": 0.3846
             }
           ]
@@ -2153,220 +2241,220 @@
       "display": "I walked in unsure. I walked out a communicator, a builder, a leader.",
       "spoken": "I walked in unsure. I walked out a communicator, a builder, a leader.",
       "file": "line_12.mp3",
-      "audioStart": 35.75,
-      "start": 35.85,
-      "end": 38.8962,
+      "audioStart": 36.25,
+      "start": 36.35,
+      "end": 39.3962,
       "words": [
         {
           "spoken": "I",
           "text": "I",
-          "start": 35.85,
-          "end": 35.9846,
+          "start": 36.35,
+          "end": 36.4846,
           "duration": 0.1346
         },
         {
           "spoken": "walked",
           "text": "Walked",
-          "start": 35.9943,
-          "end": 36.1962,
+          "start": 36.4943,
+          "end": 36.6962,
           "duration": 0.2019
         },
         {
           "spoken": "in",
           "text": "In",
-          "start": 36.2058,
-          "end": 36.2635,
+          "start": 36.7058,
+          "end": 36.7635,
           "duration": 0.0577
         },
         {
           "spoken": "unsure",
           "text": "unsure.",
-          "start": 36.2731,
-          "end": 36.6192,
+          "start": 36.7731,
+          "end": 37.1192,
           "duration": 0.3462
         },
         {
           "spoken": "I",
           "text": "I",
-          "start": 36.8865,
-          "end": 37.0308,
+          "start": 37.3865,
+          "end": 37.5308,
           "duration": 0.1442
         },
         {
           "spoken": "walked",
           "text": "Walked",
-          "start": 37.0404,
-          "end": 37.2519,
+          "start": 37.5404,
+          "end": 37.7519,
           "duration": 0.2115
         },
         {
           "spoken": "out",
           "text": "Out",
-          "start": 37.2615,
-          "end": 37.3673,
+          "start": 37.7615,
+          "end": 37.8673,
           "duration": 0.1057
         },
         {
           "spoken": "a",
           "text": "A",
-          "start": 37.3769,
-          "end": 37.4154,
+          "start": 37.8769,
+          "end": 37.9154,
           "duration": 0.0385
         },
         {
           "spoken": "communicator",
           "text": "communicator,",
-          "start": 37.425,
-          "end": 37.9923,
+          "start": 37.925,
+          "end": 38.4923,
           "duration": 0.5673
         },
         {
           "spoken": "a",
           "text": "A",
-          "start": 38.0981,
-          "end": 38.1365,
+          "start": 38.5981,
+          "end": 38.6365,
           "duration": 0.0385
         },
         {
           "spoken": "builder",
           "text": "builder,",
-          "start": 38.1462,
-          "end": 38.4346,
+          "start": 38.6462,
+          "end": 38.9346,
           "duration": 0.2885
         },
         {
           "spoken": "a",
           "text": "A",
-          "start": 38.55,
-          "end": 38.5885,
+          "start": 39.05,
+          "end": 39.0885,
           "duration": 0.0385
         },
         {
           "spoken": "leader",
           "text": "leader.",
-          "start": 38.5981,
-          "end": 38.8962,
+          "start": 39.0981,
+          "end": 39.3962,
           "duration": 0.2981
         }
       ],
       "chunks": [
         {
-          "start": 35.85,
-          "end": 36.8865,
+          "start": 36.35,
+          "end": 37.3865,
           "words": [
             {
               "spoken": "I",
               "text": "I",
-              "start": 35.85,
-              "end": 35.9846,
+              "start": 36.35,
+              "end": 36.4846,
               "duration": 0.1346
             },
             {
               "spoken": "walked",
               "text": "Walked",
-              "start": 35.9943,
-              "end": 36.1962,
+              "start": 36.4943,
+              "end": 36.6962,
               "duration": 0.2019
             },
             {
               "spoken": "in",
               "text": "In",
-              "start": 36.2058,
-              "end": 36.2635,
+              "start": 36.7058,
+              "end": 36.7635,
               "duration": 0.0577
             },
             {
               "spoken": "unsure",
               "text": "unsure.",
-              "start": 36.2731,
-              "end": 36.6192,
+              "start": 36.7731,
+              "end": 37.1192,
               "duration": 0.3462
             }
           ]
         },
         {
-          "start": 36.8865,
-          "end": 37.3769,
+          "start": 37.3865,
+          "end": 37.8769,
           "words": [
             {
               "spoken": "I",
               "text": "I",
-              "start": 36.8865,
-              "end": 37.0308,
+              "start": 37.3865,
+              "end": 37.5308,
               "duration": 0.1442
             },
             {
               "spoken": "walked",
               "text": "Walked",
-              "start": 37.0404,
-              "end": 37.2519,
+              "start": 37.5404,
+              "end": 37.7519,
               "duration": 0.2115
             },
             {
               "spoken": "out",
               "text": "Out",
-              "start": 37.2615,
-              "end": 37.3673,
+              "start": 37.7615,
+              "end": 37.8673,
               "duration": 0.1057
             }
           ]
         },
         {
-          "start": 37.3769,
-          "end": 38.0981,
+          "start": 37.8769,
+          "end": 38.5981,
           "words": [
             {
               "spoken": "a",
               "text": "A",
-              "start": 37.3769,
-              "end": 37.4154,
+              "start": 37.8769,
+              "end": 37.9154,
               "duration": 0.0385
             },
             {
               "spoken": "communicator",
               "text": "communicator,",
-              "start": 37.425,
-              "end": 37.9923,
+              "start": 37.925,
+              "end": 38.4923,
               "duration": 0.5673
             }
           ]
         },
         {
-          "start": 38.0981,
-          "end": 38.55,
+          "start": 38.5981,
+          "end": 39.05,
           "words": [
             {
               "spoken": "a",
               "text": "A",
-              "start": 38.0981,
-              "end": 38.1365,
+              "start": 38.5981,
+              "end": 38.6365,
               "duration": 0.0385
             },
             {
               "spoken": "builder",
               "text": "builder,",
-              "start": 38.1462,
-              "end": 38.4346,
+              "start": 38.6462,
+              "end": 38.9346,
               "duration": 0.2885
             }
           ]
         },
         {
-          "start": 38.55,
-          "end": 39.1162,
+          "start": 39.05,
+          "end": 39.6162,
           "words": [
             {
               "spoken": "a",
               "text": "A",
-              "start": 38.55,
-              "end": 38.5885,
+              "start": 39.05,
+              "end": 39.0885,
               "duration": 0.0385
             },
             {
               "spoken": "leader",
               "text": "leader.",
-              "start": 38.5981,
-              "end": 38.8962,
+              "start": 39.0981,
+              "end": 39.3962,
               "duration": 0.2981
             }
           ]
@@ -2378,296 +2466,296 @@
       "display": "Don't wait to feel ready. Apply scared. CSITAN's EM form is open. Apply now and build your skills!",
       "spoken": "Don't wait to feel ready. Apply scared. See-sit-an's E.M. form is open. Apply now, and build your skills!",
       "file": "line_13.mp3",
-      "audioStart": 39.05,
-      "start": 39.15,
-      "end": 43.9461,
+      "audioStart": 39.5,
+      "start": 39.6,
+      "end": 44.3961,
       "words": [
         {
           "spoken": "Don't",
           "text": "Don't",
-          "start": 39.15,
-          "end": 39.3327,
+          "start": 39.6,
+          "end": 39.7827,
           "duration": 0.1827
         },
         {
           "spoken": "wait",
           "text": "Wait",
-          "start": 39.3423,
-          "end": 39.448,
+          "start": 39.7923,
+          "end": 39.898,
           "duration": 0.1057
         },
         {
           "spoken": "to",
           "text": "To",
-          "start": 39.4577,
-          "end": 39.5154,
+          "start": 39.9077,
+          "end": 39.9654,
           "duration": 0.0577
         },
         {
           "spoken": "feel",
           "text": "Feel",
-          "start": 39.525,
-          "end": 39.6981,
+          "start": 39.975,
+          "end": 40.1481,
           "duration": 0.1731
         },
         {
           "spoken": "ready",
           "text": "ready.",
-          "start": 39.7077,
-          "end": 39.9385,
+          "start": 40.1577,
+          "end": 40.3885,
           "duration": 0.2308
         },
         {
           "spoken": "Apply",
           "text": "Apply",
-          "start": 40.2057,
-          "end": 40.5038,
+          "start": 40.6557,
+          "end": 40.9538,
           "duration": 0.2981
         },
         {
           "spoken": "scared",
           "text": "scared.",
-          "start": 40.5135,
-          "end": 40.85,
+          "start": 40.9635,
+          "end": 41.3,
           "duration": 0.3365
         },
         {
           "spoken": "See-sit-an's",
           "text": "CSITAN's",
-          "start": 41.1288,
-          "end": 41.6192,
+          "start": 41.5788,
+          "end": 42.0692,
           "duration": 0.4904
         },
         {
           "spoken": "E.M.",
           "text": "EM",
-          "start": 41.6288,
-          "end": 41.7827,
+          "start": 42.0788,
+          "end": 42.2327,
           "duration": 0.1538
         },
         {
           "spoken": "form",
           "text": "Form",
-          "start": 41.7923,
-          "end": 42.023,
+          "start": 42.2423,
+          "end": 42.473,
           "duration": 0.2308
         },
         {
           "spoken": "is",
           "text": "Is",
-          "start": 42.0327,
-          "end": 42.1673,
+          "start": 42.4827,
+          "end": 42.6173,
           "duration": 0.1346
         },
         {
           "spoken": "open",
           "text": "open.",
-          "start": 42.1769,
-          "end": 42.4462,
+          "start": 42.6269,
+          "end": 42.8962,
           "duration": 0.2692
         },
         {
           "spoken": "Apply",
           "text": "Apply",
-          "start": 42.725,
-          "end": 42.9942,
+          "start": 43.175,
+          "end": 43.4442,
           "duration": 0.2692
         },
         {
           "spoken": "now",
           "text": "Now",
-          "start": 43.0038,
-          "end": 43.2154,
+          "start": 43.4538,
+          "end": 43.6654,
           "duration": 0.2115
         },
         {
           "spoken": "and",
           "text": "And",
-          "start": 43.2442,
-          "end": 43.3308,
+          "start": 43.6942,
+          "end": 43.7808,
           "duration": 0.0865
         },
         {
           "spoken": "build",
           "text": "Build",
-          "start": 43.3404,
-          "end": 43.4942,
+          "start": 43.7904,
+          "end": 43.9442,
           "duration": 0.1538
         },
         {
           "spoken": "your",
           "text": "Your",
-          "start": 43.5038,
-          "end": 43.5711,
+          "start": 43.9538,
+          "end": 44.0211,
           "duration": 0.0673
         },
         {
           "spoken": "skills",
           "text": "skills!",
-          "start": 43.5807,
-          "end": 43.9461,
+          "start": 44.0307,
+          "end": 44.3961,
           "duration": 0.3654
         }
       ],
       "chunks": [
         {
-          "start": 39.15,
-          "end": 40.2057,
+          "start": 39.6,
+          "end": 40.6557,
           "words": [
             {
               "spoken": "Don't",
               "text": "Don't",
-              "start": 39.15,
-              "end": 39.3327,
+              "start": 39.6,
+              "end": 39.7827,
               "duration": 0.1827
             },
             {
               "spoken": "wait",
               "text": "Wait",
-              "start": 39.3423,
-              "end": 39.448,
+              "start": 39.7923,
+              "end": 39.898,
               "duration": 0.1057
             },
             {
               "spoken": "to",
               "text": "To",
-              "start": 39.4577,
-              "end": 39.5154,
+              "start": 39.9077,
+              "end": 39.9654,
               "duration": 0.0577
             },
             {
               "spoken": "feel",
               "text": "Feel",
-              "start": 39.525,
-              "end": 39.6981,
+              "start": 39.975,
+              "end": 40.1481,
               "duration": 0.1731
             },
             {
               "spoken": "ready",
               "text": "ready.",
-              "start": 39.7077,
-              "end": 39.9385,
+              "start": 40.1577,
+              "end": 40.3885,
               "duration": 0.2308
             }
           ]
         },
         {
-          "start": 40.2057,
-          "end": 41.1288,
+          "start": 40.6557,
+          "end": 41.5788,
           "words": [
             {
               "spoken": "Apply",
               "text": "Apply",
-              "start": 40.2057,
-              "end": 40.5038,
+              "start": 40.6557,
+              "end": 40.9538,
               "duration": 0.2981
             },
             {
               "spoken": "scared",
               "text": "scared.",
-              "start": 40.5135,
-              "end": 40.85,
+              "start": 40.9635,
+              "end": 41.3,
               "duration": 0.3365
             }
           ]
         },
         {
-          "start": 41.1288,
-          "end": 42.0327,
+          "start": 41.5788,
+          "end": 42.4827,
           "words": [
             {
               "spoken": "See-sit-an's",
               "text": "CSITAN's",
-              "start": 41.1288,
-              "end": 41.6192,
+              "start": 41.5788,
+              "end": 42.0692,
               "duration": 0.4904
             },
             {
               "spoken": "E.M.",
               "text": "EM",
-              "start": 41.6288,
-              "end": 41.7827,
+              "start": 42.0788,
+              "end": 42.2327,
               "duration": 0.1538
             },
             {
               "spoken": "form",
               "text": "Form",
-              "start": 41.7923,
-              "end": 42.023,
+              "start": 42.2423,
+              "end": 42.473,
               "duration": 0.2308
             }
           ]
         },
         {
-          "start": 42.0327,
-          "end": 42.725,
+          "start": 42.4827,
+          "end": 43.175,
           "words": [
             {
               "spoken": "is",
               "text": "Is",
-              "start": 42.0327,
-              "end": 42.1673,
+              "start": 42.4827,
+              "end": 42.6173,
               "duration": 0.1346
             },
             {
               "spoken": "open",
               "text": "open.",
-              "start": 42.1769,
-              "end": 42.4462,
+              "start": 42.6269,
+              "end": 42.8962,
               "duration": 0.2692
             }
           ]
         },
         {
-          "start": 42.725,
-          "end": 43.3404,
+          "start": 43.175,
+          "end": 43.7904,
           "words": [
             {
               "spoken": "Apply",
               "text": "Apply",
-              "start": 42.725,
-              "end": 42.9942,
+              "start": 43.175,
+              "end": 43.4442,
               "duration": 0.2692
             },
             {
               "spoken": "now",
               "text": "Now",
-              "start": 43.0038,
-              "end": 43.2154,
+              "start": 43.4538,
+              "end": 43.6654,
               "duration": 0.2115
             },
             {
               "spoken": "and",
               "text": "And",
-              "start": 43.2442,
-              "end": 43.3308,
+              "start": 43.6942,
+              "end": 43.7808,
               "duration": 0.0865
             }
           ]
         },
         {
-          "start": 43.3404,
-          "end": 44.1661,
+          "start": 43.7904,
+          "end": 44.6161,
           "words": [
             {
               "spoken": "build",
               "text": "Build",
-              "start": 43.3404,
-              "end": 43.4942,
+              "start": 43.7904,
+              "end": 43.9442,
               "duration": 0.1538
             },
             {
               "spoken": "your",
               "text": "Your",
-              "start": 43.5038,
-              "end": 43.5711,
+              "start": 43.9538,
+              "end": 44.0211,
               "duration": 0.0673
             },
             {
               "spoken": "skills",
               "text": "skills!",
-              "start": 43.5807,
-              "end": 43.9461,
+              "start": 44.0307,
+              "end": 44.3961,
               "duration": 0.3654
             }
           ]

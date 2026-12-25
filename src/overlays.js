@@ -1,7 +1,11 @@
 /* ==========================================================================
    APPLY SCARED — deterministic DOM overlays
    Every visual is a pure function of t (seconds). No CSS transitions, no timers.
+   Semantic overlay beats stay authored on the original clock and are remapped
+   through newToOld(); captions and the new huss opening use the new clock.
    ========================================================================== */
+
+import { newToOld } from './timewarp.js';
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const seg = (t, a, b) => clamp((t - a) / (b - a));
@@ -147,6 +151,8 @@ export function createOverlays(timings, waitForFonts = true) {
 
   const opening = {
     overlay: $('#opening-overlay'),
+    chant: $('#openChant'),
+    chantWords: $$('#openChant span'),
     wrap: $('#openWrap'),
     brand: $('#openBrand'),
     title: $('#openTitle'),
@@ -164,10 +170,15 @@ export function createOverlays(timings, waitForFonts = true) {
     const w = arr.find((x) => String(x.text || '').toLowerCase().replace(/[^a-z']/g, '') === needle);
     return w ? w.start : fallback;
   };
+  // Convert word times from the new clock back to the semantic authoring clock.
+  const oldWordStart = (arr, needle, fallbackOld) => {
+    const w = arr.find((x) => String(x.text || '').toLowerCase().replace(/[^a-z']/g, '') === needle);
+    return w ? newToOld(w.start) : fallbackOld;
+  };
   const doubtTimings = [
-    { start: wordStart(l5Words, 'you', 18.26), rot: -7, bob: 0.0 },
-    { start: wordStart(l5Words, 'no', 18.71), rot: 5, bob: 1.7 },
-    { start: Math.max(wordStart(l5Words, "they'll", 19.62) - 0.01, 19.6), rot: 0, bob: 3.1 },
+    { start: oldWordStart(l5Words, 'you', 18.26), rot: -7, bob: 0.0 },
+    { start: oldWordStart(l5Words, 'no', 18.71), rot: 5, bob: 1.7 },
+    { start: Math.max(oldWordStart(l5Words, "they'll", 19.62) - 0.01, 19.6), rot: 0, bob: 3.1 },
   ];
   const doubtEls = $$('.doubt-bubble').map((el, i) => ({ el, ...doubtTimings[i] }));
 
@@ -221,9 +232,9 @@ export function createOverlays(timings, waitForFonts = true) {
   const line4 = timings.lines.find((l) => Number(l.id) === 4);
   const l4Words = line4 ? line4.words : [];
   const igPostStart = 10.94;
-  const igCommunityStart = wordStart(l4Words, 'community', 12.86);
-  const igValleyStart = wordStart(l4Words, 'kathmandu', 15.66);
-  const igOpenWordStart = wordStart(l4Words, 'open', 17.22);
+  const igCommunityStart = oldWordStart(l4Words, 'community', 12.86);
+  const igValleyStart = oldWordStart(l4Words, 'kathmandu', 15.66);
+  const igOpenWordStart = oldWordStart(l4Words, 'open', 17.22);
   const igBannerStart = 16.66;
 
   /* --------------------------- form overlay ------------------------------ */
@@ -264,7 +275,7 @@ export function createOverlays(timings, waitForFonts = true) {
   const line12 = timings.lines.find((l) => Number(l.id) === 12);
   const l12Words = line12 ? line12.words : [];
   const walkedWords = l12Words.filter((w) => String(w.text || '').toLowerCase().startsWith('walked'));
-  const splitOutStart = walkedWords.length > 1 ? walkedWords[1].start : 37.04;
+  const splitOutStart = walkedWords.length > 1 ? newToOld(walkedWords[1].start) : 37.04;
 
   /* ------------------------------ CTA overlay ---------------------------- */
 
@@ -387,31 +398,48 @@ export function createOverlays(timings, waitForFonts = true) {
   }
 
   function updateOpening(t) {
-    const active = t >= 0.06 && t <= 4.98;
+    const active = t >= 0.06 && t <= 6.32;
     showOverlay(opening.overlay, active);
     if (!active) return;
 
-    const out = easeInCubic(seg(t, 4.68, 4.95));
+    const out = easeInCubic(seg(t, 6.02, 6.28));
     opening.wrap.style.opacity = n3(1 - out);
     opening.wrap.style.transform = `translate3d(0, ${n3(-22 * out)}px, 0) scale(${n3(1 - 0.025 * out)})`;
 
-    const bP = seg(t, 0.1, 0.38);
+    // 1) Auto-tuned "HUSS! HUSS! HUSS!" chant lands on the three opening beats.
+    const chantOutP = seg(t, 0.80, 0.95);
+    const chantOutE = easeInCubic(chantOutP);
+    opening.chant.style.opacity = n3(clamp((t - 0.04) * 10) * (1 - chantOutE));
+    opening.chant.style.transform = `translate3d(0, ${n3(-30 * chantOutE)}px, 0) scale(${n3(1 - 0.07 * chantOutE)})`;
+    opening.chantWords.forEach((sp, i) => {
+      const st = [0.07, 0.26, 0.45][i];
+      const p = seg(t, st, st + 0.24);
+      const e = easeOutBack(p, 2.6);
+      const age = Math.max(0, t - st);
+      const bob = 1 + 0.045 * Math.sin(age * 15 + i * 1.5) * Math.exp(-age * 2.0);
+      const y = (1 - easeOutCubic(p)) * 58 + Math.sin(age * 10 + i * 1.3) * 4;
+      sp.style.opacity = n3(clamp(p * 3.5));
+      sp.style.transform = `translate3d(0, ${n3(y)}px, 0) rotate(${n3([-5, 2, -3][i] + (1 - e) * -14)}deg) scale(${n3((0.35 + 0.65 * e) * bob)})`;
+    });
+
+    // 2) Then the valley-wide hook: EVERYONE'S SURE / BUT I'M UNSURE.
+    const bP = seg(t, 0.94, 1.2);
     const bE = easeOutCubic(bP);
     opening.brand.style.opacity = n3(clamp(bP * 3) * (1 - out));
     opening.brand.style.transform = `translate3d(0, ${n3((1 - bE) * -24)}px, 0) scale(${n3(0.82 + 0.18 * easeOutBack(bP, 2.0))})`;
 
-    const tP = seg(t, 0.24, 0.56);
+    const tP = seg(t, 1.28, 1.6);
     const tE = easeOutCubic(tP);
     opening.title.style.opacity = n3(clamp(tP * 3) * (1 - out));
     opening.title.style.transform = `translate3d(0, ${n3((1 - tE) * -38)}px, 0) rotate(${n3(lerp(-3, 0, tE))}deg) scale(${n3(lerp(0.68, 1, easeOutBack(tP, 2.4)) * (1 - 0.02 * out))})`;
-    opening.community.style.transform = `translate3d(0, ${n3(4 * Math.sin((t - 0.3) * 2.6))}px, 0) scale(${n3(1 + 0.028 * Math.sin((t - 0.7) * 2.9))})`;
+    opening.community.style.transform = `translate3d(0, ${n3(4 * Math.sin((t - 1.3) * 2.6))}px, 0) scale(${n3(1 + 0.028 * Math.sin((t - 1.7) * 2.9))})`;
 
-    const bandP = seg(t, 0.68, 0.94);
+    const bandP = seg(t, 5.02, 5.3);
     const bandE = easeOutCubic(bandP);
     opening.band.style.opacity = n3(clamp(bandP * 3) * (1 - out));
     opening.band.style.transform = `translate3d(0, ${n3((1 - bandE) * 26)}px, 0) scale(${n3(0.86 + 0.14 * easeOutBack(bandP, 1.9))})`;
 
-    const subP = seg(t, 0.96, 1.2);
+    const subP = seg(t, 1.62, 1.86);
     opening.sub.style.opacity = n3(clamp(subP * 3) * (1 - out));
     opening.sub.style.transform = `translate3d(0, ${n3((1 - easeOutCubic(subP)) * 16)}px, 0)`;
   }
@@ -1189,19 +1217,20 @@ export function createOverlays(timings, waitForFonts = true) {
 
   function update(t) {
     const tt = clamp(t, 0, timings.duration);
-    updateBeat(tt);
+    const ot = newToOld(tt);
+    updateBeat(ot);
     updateOpening(tt);
     updateCaptions(tt);
-    updateDoubts(tt);
-    updateGrowth(tt);
-    updateIG(tt);
-    updateForm(tt);
-    updateCall(tt);
-    updateInterview(tt);
-    updateSplit(tt);
-    updateSel(tt);
-    updateCTA(tt);
-    updateFx(tt);
+    updateDoubts(ot);
+    updateGrowth(ot);
+    updateIG(ot);
+    updateForm(ot);
+    updateCall(ot);
+    updateInterview(ot);
+    updateSplit(ot);
+    updateSel(ot);
+    updateCTA(ot);
+    updateFx(ot);
   }
 
   return {

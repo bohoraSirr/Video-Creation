@@ -10,35 +10,77 @@ FPS = 30
 # — including the interview, the one-week-later time jump and the final CTA —
 # fits inside 44.80 seconds with clean breathing room.
 LINE_STARTS = {
-    1: 0.10,   # opening: joined BSc CSIT, unsure, no connections, no event info
-    2: 5.00,   # resume original script from ~5s: first day
-    3: 8.55,   # ideas but self-doubt
-    4: 10.40,  # Instagram discovery + CSITAN as one valley-wide community
-    5: 17.60,  # inner doubt
-    6: 20.37,  # what's the worst that could happen?
-    7: 22.34,  # fill form and hit submit
-    8: 25.10,  # call for interview
-    9: 27.35,  # interview with full honesty
-    10: 29.05, # one week later — selected as EM
-    11: 31.30, # growth montage
-    12: 35.85, # before / after
-    13: 39.15, # CTA
+    1: 0.90,   # opening: huss-huss-huss chant, then valley-wide BSc CSIT confidence hook
+    2: 6.46,   # resume original script: first day
+    3: 9.99,   # ideas but self-doubt
+    4: 11.78,  # Instagram discovery + CSITAN as one valley-wide community
+    5: 18.95,  # inner doubt
+    6: 21.69,  # what's the worst that could happen?
+    7: 23.63,  # fill form and hit submit
+    8: 26.37,  # call for interview
+    9: 28.62,  # interview with full honesty
+    10: 30.27, # one week later — selected as EM
+    11: 32.10, # growth montage
+    12: 36.35, # before / after
+    13: 39.60, # CTA
 }
 
+# Semantic time map: old 44.8s cut -> revised cut with the opening huss hook.
+# Overlay/world logic stays authored against the old semantic clock and is
+# remapped through these anchors, while captions/VO use the new clock directly.
+RETIME_ANCHORS = [
+    (0.0, 0.0),
+    (5.0, 6.34),
+    (8.5, 9.94),
+    (8.55, 9.99),
+    (10.2231, 11.6631),
+    (10.35, 11.73),
+    (10.4, 11.78),
+    (17.4557, 18.8358),
+    (17.52, 18.87),
+    (17.6, 18.95),
+    (20.2327, 21.5827),
+    (20.3, 21.62),
+    (20.37, 21.69),
+    (22.2046, 23.5246),
+    (22.27, 23.56),
+    (22.34, 23.63),
+    (24.8669, 26.1569),
+    (25.02, 26.29),
+    (25.1, 26.37),
+    (27.2327, 28.5027),
+    (27.28, 28.55),
+    (27.35, 28.62),
+    (28.8019, 30.0719),
+    (29.02, 30.24),
+    (29.05, 30.27),
+    (30.5788, 31.7988),
+    (31.15, 31.95),
+    (31.3, 32.1),
+    (35.3365, 36.1365),
+    (35.7, 36.2),
+    (35.85, 36.35),
+    (38.8962, 39.3962),
+    (39.05, 39.5),
+    (39.15, 39.6),
+    (43.9461, 44.3961),
+    (44.8, 44.8),
+]
+
 SHOTS = [
-    {"id": 1, "name": "Joined CSIT", "start": 0.00, "end": 5.00, "set": "campus"},
-    {"id": 2, "name": "First Day", "start": 5.00, "end": 8.50, "set": "classroom"},
-    {"id": 3, "name": "Hesitation", "start": 8.50, "end": 10.35, "set": "classroom"},
-    {"id": 4, "name": "Instagram Community Post", "start": 10.35, "end": 17.52, "set": "corridor"},
-    {"id": 5, "name": "Self Doubt", "start": 17.52, "end": 20.30, "set": "corridor"},
-    {"id": 6, "name": "The Risk", "start": 20.30, "end": 22.27, "set": "corridor"},
-    {"id": 7, "name": "Submit", "start": 22.27, "end": 25.02, "set": "corridor"},
-    {"id": 8, "name": "Interview Call", "start": 25.02, "end": 27.28, "set": "corridor"},
-    {"id": 9, "name": "Interview", "start": 27.28, "end": 29.02, "set": "interview"},
-    {"id": 10, "name": "One Week Later Selected EM", "start": 29.02, "end": 31.15, "set": "corridor"},
-    {"id": 11, "name": "Impact Montage", "start": 31.15, "end": 35.70, "set": "growth"},
-    {"id": 12, "name": "Before After", "start": 35.70, "end": 39.05, "set": "split"},
-    {"id": 13, "name": "Call To Action", "start": 39.05, "end": 44.80, "set": "cta"},
+    {"id": 1, "name": "Joined CSIT", "start": 0.0, "end": 6.34, "set": "campus"},
+    {"id": 2, "name": "First Day", "start": 6.34, "end": 9.94, "set": "classroom"},
+    {"id": 3, "name": "Hesitation", "start": 9.94, "end": 11.73, "set": "classroom"},
+    {"id": 4, "name": "Instagram Community Post", "start": 11.73, "end": 18.87, "set": "corridor"},
+    {"id": 5, "name": "Self Doubt", "start": 18.87, "end": 21.62, "set": "corridor"},
+    {"id": 6, "name": "The Risk", "start": 21.62, "end": 23.56, "set": "corridor"},
+    {"id": 7, "name": "Submit", "start": 23.56, "end": 26.29, "set": "corridor"},
+    {"id": 8, "name": "Interview Call", "start": 26.29, "end": 28.55, "set": "corridor"},
+    {"id": 9, "name": "Interview", "start": 28.55, "end": 30.24, "set": "interview"},
+    {"id": 10, "name": "One Week Later Selected EM", "start": 30.24, "end": 31.95, "set": "corridor"},
+    {"id": 11, "name": "Impact Montage", "start": 31.95, "end": 36.20, "set": "growth"},
+    {"id": 12, "name": "Before After", "start": 36.20, "end": 39.50, "set": "split"},
+    {"id": 13, "name": "Call To Action", "start": 39.50, "end": 44.80, "set": "cta"},
 ]
 
 WORD_MAP = {
@@ -51,7 +93,7 @@ WORD_MAP = {
 
 # Sentence-case display form + punctuation for the pop captions.
 DISPLAY_OVERRIDES = {
-    1: {3: "CSIT,", 7: "unsure.", 9: "connections,", 15: "events."},
+    1: {2: "Valley,", 13: "confidence...", 20: "form."},
     2: {4: "CSIT.", 9: "sure."},
     3: {2: "ideas...", 7: "myself."},
     4: {2: "Instagram...", 6: "CSITAN:", 15: "Valley.", 18: "open."},
@@ -68,7 +110,7 @@ DISPLAY_OVERRIDES = {
 
 # Manual caption phrase lengths; each list sums to the line's word count.
 CHUNK_SIZES = {
-    1: [4, 4, 3, 5],
+    1: [3, 3, 2, 4, 2, 3, 4],
     2: [2, 3, 2, 3],
     3: [3, 3, 2],
     4: [3, 3, 3, 4, 3, 3],
@@ -159,6 +201,8 @@ def main():
         "lines": lines,
     }
     OUT.write_text(json.dumps(timeline, indent=2), encoding="utf-8")
+    retime = {"anchors": [{"old": o, "new": n} for o, n in RETIME_ANCHORS]}
+    Path("public/retime.json").write_text(json.dumps(retime, indent=2), encoding="utf-8")
     print(f"Timeline: {TOTAL_DURATION}s / {timeline['frames']} frames -> {OUT}")
 
 
